@@ -1,0 +1,51 @@
+{
+  "seed": 41,
+  "best_epoch": 17,
+  "val_macro_f1": 0.935435488830624,
+  "val_macro_f1_last5": 0.9073985975303953,
+  "val_accuracy": 0.9488078541374474,
+  "val_f1_barbell_row": 0.6106870229007634,
+  "val_recall_barbell_row": 0.6451612903225806,
+  "train_macro_f1_noaug": 0.9960099573530273,
+  "overfit_gap": 0.060574468522403335,
+  "overfit_verdict": "약한 과적합",
+  "minutes": 18.245330990001094,
+  "val_f1/Y - Exercise": 0.992,
+  "val_f1/니푸쉬업": 1.0,
+  "val_f1/덤벨 벤트오버 로우": 0.9710610932475884,
+  "val_f1/딥스": 1.0,
+  "val_f1/라잉 레그 레이즈": 0.952755905511811,
+  "val_f1/랫풀 다운": 0.9921259842519685,
+  "val_f1/로잉머신": 1.0,
+  "val_f1/바벨 데드리프트": 0.8338762214983714,
+  "val_f1/바벨 런지": 0.9808917197452229,
+  "val_f1/바벨 로우": 0.6106870229007634,
+  "val_f1/바이시클 크런치": 0.9147286821705426,
+  "val_f1/케이블 크런치": 0.9770992366412213,
+  "config": {
+    "preprocess": "person crop(YOLOv8n, score>0.7, margin 0.3) → letterbox 320",
+    "augment": {
+      "hflip": 0.5,
+      "translate": 0.05,
+      "scale": [
+        0.9,
+        1.1
+      ],
+      "brightness": 0.2,
+      "contrast": 0.2
+    },
+    "model": "ResNet18 ImageNet, Full FT",
+    "dropout": 0.3,
+    "epochs": 50,
+    "early_stopping": "none (best Val Macro F1 epoch saved)",
+    "batch_size": 32,
+    "optimizer": "AdamW(fc 0.001, backbone 0.0001, wd 0.0001)",
+    "scheduler": "CosineAnnealingLR(T_max=50)",
+    "loss": "CE(label_smoothing=0.0)",
+    "amp": "float16",
+    "eval": "Val whole image, 1 view"
+  },
+  "torch": "2.14.0+cu130",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "finished_at": "2026-12-02T12:18:00"
+}

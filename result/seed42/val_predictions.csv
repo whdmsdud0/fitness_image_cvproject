@@ -1,0 +1,1427 @@
+﻿image_id,target_id,exercise,person_id,clip_id,camera,pred_id,correct,pred_exercise,confidence
+fitness_0014781fbcc95ad970964f3e,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,E,2,True,덤벨 벤트오버 로우,0.97310615
+fitness_00311893ca6ab032c177b7c2,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,B,3,True,딥스,0.99996424
+fitness_004f59bddd012ca10227a3f9,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,D,2,True,덤벨 벤트오버 로우,0.99831545
+fitness_0093fa9d5983ad97430a4f51,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,C,7,True,바벨 데드리프트,0.9689771
+fitness_00dd26fd3ab297a8ec2e5688,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,B,6,True,로잉머신,0.9991541
+fitness_0101e952000f64c606368f8a,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,E,8,True,바벨 런지,0.99875355
+fitness_012407e8454cb2cf18312144,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,E,6,True,로잉머신,0.9999769
+fitness_018d628da36b9c6a0d14cdb9,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,D,4,True,라잉 레그 레이즈,0.92850435
+fitness_01da1933acd8f32529dd2782,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,B,10,True,바이시클 크런치,0.73531544
+fitness_027c0eb568d57dd5d1743769,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,B,11,True,케이블 크런치,0.9823309
+fitness_028d997b273209815a4bf6e5,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,A,7,True,바벨 데드리프트,0.9911641
+fitness_02a84bd4bc3a209f6957c25a,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,C,6,True,로잉머신,0.9999833
+fitness_02b15eebe91dc81bfb3f5678,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,E,6,True,로잉머신,0.9999629
+fitness_02d4da7e53ccbe85572c55bc,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,D,0,True,Y - Exercise,0.9983285
+fitness_02d51c2f0d2c5558dbe1947d,6,로잉머신,Z89,clip_600f216c314caedb61334121,E,6,True,로잉머신,0.9998988
+fitness_033c9326ec79a572a982b35b,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,E,3,True,딥스,0.992235
+fitness_03464f27f72c99a15aa6c5ba,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,B,3,True,딥스,0.99984705
+fitness_036c1ab80b2b0f58d5cfcdfc,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,B,1,True,니푸쉬업,0.99999535
+fitness_036cd934c8ae5c9c96417645,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,E,5,True,랫풀 다운,0.99997306
+fitness_0379b4948255bc8122c61de5,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,D,7,False,바벨 데드리프트,0.98275155
+fitness_03ee6124b651100ff87d1a9f,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,D,2,True,덤벨 벤트오버 로우,0.9999089
+fitness_045c5ec9ceb3096b7cfef22a,2,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,C,7,False,바벨 데드리프트,0.366497
+fitness_049de64d48fe4cb4eae5071c,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,A,2,True,덤벨 벤트오버 로우,0.70339185
+fitness_04a3bc962a77aa6fb8e93cb6,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,D,7,True,바벨 데드리프트,0.9993605
+fitness_0523ed9983a0e04be0c08112,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,B,3,True,딥스,0.99978155
+fitness_05985f674d285be33d6f9e75,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,E,8,True,바벨 런지,0.9997814
+fitness_05a5f3ddcaf167c7568cdbe5,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,E,7,True,바벨 데드리프트,0.97791344
+fitness_05a9f287b58da2896f2aade5,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,C,5,True,랫풀 다운,0.9998838
+fitness_05f760ff54e7f8935711575c,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,C,6,True,로잉머신,0.9998847
+fitness_05f7a0f732b64ce19ac0c217,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,E,0,True,Y - Exercise,0.9422092
+fitness_060052e7dc13b5665aba0708,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,D,6,True,로잉머신,0.9999945
+fitness_0628efa64b750003da2a5b4f,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,A,1,True,니푸쉬업,0.99999857
+fitness_066d99d26a4f1ad942a367f4,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,A,8,True,바벨 런지,0.99920636
+fitness_06f8e1a8d18a070197ec6706,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,B,7,True,바벨 데드리프트,0.998024
+fitness_071050156511777d69266e77,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,B,1,True,니푸쉬업,0.9999877
+fitness_0737c8e9a8928998d42ff101,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,B,2,True,덤벨 벤트오버 로우,0.9984869
+fitness_075530318c93e5bef426dba9,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,A,10,True,바이시클 크런치,0.9994311
+fitness_07a4c2b231d4d0f23251fc15,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,D,8,True,바벨 런지,0.99969697
+fitness_07db0fa8c1625a4a928c00b8,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,E,2,True,덤벨 벤트오버 로우,0.8988437
+fitness_08961f670d6678731520131b,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,E,9,False,바벨 로우,0.5160126
+fitness_0918e3db9b5f81e8dbcb3883,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,B,7,True,바벨 데드리프트,0.9998259
+fitness_0924a58b99bdd4ea4e9038f8,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,B,5,True,랫풀 다운,0.9997732
+fitness_09273e110bdd94a27b9563f4,1,니푸쉬업,Z62,clip_10813678011748551bc13238,E,1,True,니푸쉬업,0.9999908
+fitness_0945202ed7a8dff335d1fee4,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,A,4,True,라잉 레그 레이즈,0.6172086
+fitness_096a0f5936cb058b51f6c9c3,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,D,1,True,니푸쉬업,0.99978083
+fitness_0970954f39acee457aa4a415,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,C,3,True,딥스,0.99950397
+fitness_0ac9c184f2ca0bee6df27de3,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,E,8,True,바벨 런지,0.99989235
+fitness_0b0b747b0ec2435776a5c86d,6,로잉머신,Z89,clip_147cb54367edc54e11823711,B,6,True,로잉머신,0.99998534
+fitness_0b143c91ca552e9c5a8f72aa,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,B,5,True,랫풀 다운,0.9994671
+fitness_0b9279b0c9a50a2545273910,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,B,6,True,로잉머신,0.99998283
+fitness_0bab81ed473182d4dfe8d0b2,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,E,7,True,바벨 데드리프트,0.97154385
+fitness_0bb0b8b7bcbdb3a6235a67ed,3,딥스,Z89,clip_46cc528e17019b4118056236,C,3,True,딥스,0.9992105
+fitness_0bd281cf0e48a459e439bc6b,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,E,11,True,케이블 크런치,0.98796743
+fitness_0c0a28dc9d74f0fe2f02f494,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,D,5,True,랫풀 다운,0.99996805
+fitness_0c5734ed7cdc9dbc34a550fd,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,E,8,True,바벨 런지,0.99997246
+fitness_0cb07ae13616d87ca8190be4,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,D,3,True,딥스,0.9996699
+fitness_0cb0ede2f4232f6f07bfabdb,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,D,5,True,랫풀 다운,0.9998159
+fitness_0cc8d2527ac5421e16b64b6d,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,A,10,False,바이시클 크런치,0.6672648
+fitness_0cea39cf3eacdf5b5c9013da,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,E,2,True,덤벨 벤트오버 로우,0.9997168
+fitness_0cf56faf250f73f468f6f2b7,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,B,8,True,바벨 런지,0.999969
+fitness_0d61c75a2d66d01dc2d52ba0,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,C,4,True,라잉 레그 레이즈,0.99805164
+fitness_0d901fe456538c0e105bb56a,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,E,9,False,바벨 로우,0.64652884
+fitness_0dbdd74bc5a1d04280170945,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,C,8,True,바벨 런지,0.99998665
+fitness_0dbedb40725e27d43b8165d7,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,B,8,True,바벨 런지,0.99999607
+fitness_0dc480fb848d54aeb02e05ac,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,D,8,True,바벨 런지,0.99990475
+fitness_0df222b537828b2c55950b75,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,C,8,True,바벨 런지,0.9983211
+fitness_0e1155a039470dca7063c6a6,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,B,0,True,Y - Exercise,0.9992391
+fitness_0e28ae316c2319ca2d613bcc,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,B,1,True,니푸쉬업,0.99531096
+fitness_0e32bcc4462d5d8ce55f0eea,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,B,3,True,딥스,0.9999285
+fitness_0e9e3be12bced1d5b2c815a7,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,B,4,True,라잉 레그 레이즈,0.99525577
+fitness_0ec10b5ca22a56354ccb315a,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,B,5,True,랫풀 다운,0.9994916
+fitness_0ec87057beabbb9b9c3b8235,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,B,10,True,바이시클 크런치,0.99788636
+fitness_0f231cf0f0aef025c9c29ef6,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,C,1,True,니푸쉬업,0.99989235
+fitness_0f405173865224f5f628ba1f,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,E,4,True,라잉 레그 레이즈,0.7967328
+fitness_0fb41cab80dbc1f8b040f7c6,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,D,4,True,라잉 레그 레이즈,0.99144125
+fitness_0fcc74d86cd8043486e5e7d3,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,E,5,True,랫풀 다운,0.9999963
+fitness_0fe37caf6423d11e44e0b434,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,B,7,True,바벨 데드리프트,0.98633623
+fitness_0fe781a59c66e43242c5aae5,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,E,7,True,바벨 데드리프트,0.99644756
+fitness_0fe7c32da518c90884973e00,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,A,6,True,로잉머신,0.999912
+fitness_0ffab22155469c7e3ae1b2d4,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,B,4,True,라잉 레그 레이즈,0.8457823
+fitness_1022bf18e47c7d788ee33742,2,덤벨 벤트오버 로우,Z23,clip_b3b4e91b6e0084688f3250fb,E,2,True,덤벨 벤트오버 로우,0.9835671
+fitness_1033d556167c93017cd24023,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,D,6,True,로잉머신,0.99992585
+fitness_105a1637ddbecb40b130d805,2,덤벨 벤트오버 로우,Z23,clip_48fdbfa0c838c923657cde54,D,2,True,덤벨 벤트오버 로우,0.998679
+fitness_10739e710e6cf9a97bb883a1,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,A,1,True,니푸쉬업,0.99987745
+fitness_10c0696b941c90dc56623e27,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,E,10,True,바이시클 크런치,0.98064524
+fitness_10f2b279f18f058013c6843b,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,D,2,True,덤벨 벤트오버 로우,0.9921681
+fitness_115bb8f2d90340272be9b5c5,9,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,A,7,False,바벨 데드리프트,0.9946378
+fitness_115c000c06339882d11bba51,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,E,8,True,바벨 런지,0.973271
+fitness_119f1a125bbeabcacab46e40,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,D,3,True,딥스,0.997563
+fitness_11c5db2c520139023318aa29,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,A,4,True,라잉 레그 레이즈,0.69628215
+fitness_1214890d8094dca0763afcb5,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,A,5,True,랫풀 다운,0.9965283
+fitness_121ec72d0982a8b7b1c9b3d6,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,B,0,True,Y - Exercise,0.9968029
+fitness_123b23f444cefade0694860e,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,B,8,True,바벨 런지,0.9999819
+fitness_12465b29fc9ec1ad072c0cae,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,E,3,True,딥스,0.99993074
+fitness_12625d0ea0457862bc9a7c98,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,A,8,True,바벨 런지,0.9982304
+fitness_128791c4f1f6ae2207006ba2,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,A,10,True,바이시클 크런치,0.9972978
+fitness_12a89a014d7d6fc701c8e19e,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,B,5,True,랫풀 다운,0.9996797
+fitness_12af99991ad5614413a12e33,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,C,8,True,바벨 런지,0.9995308
+fitness_12bb659bcb2bb150846a107f,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,C,5,True,랫풀 다운,0.99976856
+fitness_12c1ada8de52ef980199413d,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,A,1,True,니푸쉬업,0.999811
+fitness_1328c6ecc9697549f77e3163,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,D,10,True,바이시클 크런치,0.9969627
+fitness_1362572f58993286f9cf6268,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,E,9,True,바벨 로우,0.66514957
+fitness_1383537f7f62ba60bf75bad9,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,C,10,True,바이시클 크런치,0.9201412
+fitness_14215169c1537790a713abf8,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,B,7,False,바벨 데드리프트,0.9868601
+fitness_14624d5a099e1b6a8df8521f,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,C,8,True,바벨 런지,0.9929885
+fitness_1475df7346d27a4d555636f8,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,C,3,True,딥스,0.99975044
+fitness_14d2843066bf50692c7e9c08,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,D,9,True,바벨 로우,0.5321106
+fitness_14e9e913ea9b8290bd9941dc,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,B,5,True,랫풀 다운,0.9997147
+fitness_1501e0ad5ca19e5a93ff9cda,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,A,4,True,라잉 레그 레이즈,0.38300213
+fitness_1542a16e05ab230503228560,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,E,8,True,바벨 런지,0.99993324
+fitness_154b3be07feea8c54799cf3b,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,A,9,False,바벨 로우,0.84368956
+fitness_15525b2712058d055bd281d7,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,D,1,True,니푸쉬업,0.99956495
+fitness_15b42d0fe15f9be29bd12db6,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,A,2,True,덤벨 벤트오버 로우,0.8947939
+fitness_15d2296934eac590caaea6cb,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,C,1,True,니푸쉬업,0.99952745
+fitness_15d319ff05fdc396f36e1b45,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,E,10,True,바이시클 크런치,0.99909997
+fitness_15f7318a4819229e88e1a7a5,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,A,1,True,니푸쉬업,0.99999845
+fitness_1634b63086397de9655f0098,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,E,8,True,바벨 런지,0.99997497
+fitness_164a253c358da44e342ddb98,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,E,2,True,덤벨 벤트오버 로우,0.99232966
+fitness_165b1f6226e4b23d4d450024,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,B,5,True,랫풀 다운,0.99923444
+fitness_168e960150a95fe18d4e06b7,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,B,6,True,로잉머신,0.99987423
+fitness_16996778b5158ca7bf269a18,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,C,2,True,덤벨 벤트오버 로우,0.99986374
+fitness_169b1c73398124bfe024cfa2,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,A,8,True,바벨 런지,0.9765437
+fitness_16a8e459d8ecc8c13209e41f,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,C,0,True,Y - Exercise,0.9998901
+fitness_16dc72cf9a78dd6c139feed0,9,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,B,7,False,바벨 데드리프트,0.9994205
+fitness_16e3acfec250622d69c3fc22,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,C,0,True,Y - Exercise,0.9999329
+fitness_1759c2df9d1536c417ae6f16,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,D,5,True,랫풀 다운,0.9996351
+fitness_1767a19bb5f440e9c7cd9c69,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,E,5,True,랫풀 다운,0.9999738
+fitness_177ab5702fc912250b2ff24c,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,A,2,True,덤벨 벤트오버 로우,0.5220822
+fitness_17928a31ff38a00263fc15a6,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,C,7,False,바벨 데드리프트,0.9998672
+fitness_17b888c88ef4c080fcca8026,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,D,0,True,Y - Exercise,0.9976757
+fitness_18422dd1a817c879ad8dacee,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,B,8,True,바벨 런지,0.999984
+fitness_18b38f4713dc27b7fc7aada2,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,B,4,True,라잉 레그 레이즈,0.92236507
+fitness_18c44ccc50f9a66e6a926d97,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,A,1,True,니푸쉬업,0.99999785
+fitness_18caf52e18e98d7ca490c346,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,E,7,True,바벨 데드리프트,0.9909894
+fitness_18dcf8a891f9d92476ca625d,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,D,5,True,랫풀 다운,0.9999889
+fitness_18fe39a5f05cb17b927c0d41,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,B,6,True,로잉머신,0.99996305
+fitness_191ed9ca6bf5af979ae12fdc,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,D,0,True,Y - Exercise,0.99805945
+fitness_192a8cf57f1e1b548e79ebae,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,D,5,True,랫풀 다운,0.99992967
+fitness_19858abcd8aa9778b2b8359b,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,E,4,True,라잉 레그 레이즈,0.8908831
+fitness_1992b3d9610323ed3e914191,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,C,7,True,바벨 데드리프트,0.9995566
+fitness_19c83875bac7ed0871eeec15,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,A,5,True,랫풀 다운,0.99939156
+fitness_19cd973c17d21faa6fcb96a9,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,C,1,True,니푸쉬업,0.99976224
+fitness_19eeb061d3e13fdf2aa16038,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,E,8,True,바벨 런지,0.99990916
+fitness_1a5348ffaae4981cbc33e1ae,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,B,2,True,덤벨 벤트오버 로우,0.999236
+fitness_1a627d5d53b2b0e2d8d3b29d,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,D,2,True,덤벨 벤트오버 로우,0.9987122
+fitness_1ad710319fba1f68435e6eb5,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,B,7,True,바벨 데드리프트,0.9991844
+fitness_1ad95d8b9c3391b22123f093,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,E,1,True,니푸쉬업,0.9999989
+fitness_1b2c0cb42aa2018b47e02160,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,E,7,True,바벨 데드리프트,0.92656374
+fitness_1b5fe567e14b7484c4bf4f4d,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,E,11,True,케이블 크런치,0.8345334
+fitness_1b6f9174af637d8ab638bb3e,2,덤벨 벤트오버 로우,Z23,clip_b3b4e91b6e0084688f3250fb,A,2,True,덤벨 벤트오버 로우,0.997054
+fitness_1b7f234287d226a4fb29f5f0,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,A,7,True,바벨 데드리프트,0.98905224
+fitness_1bac7b975ea2a18137e02e63,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,C,6,True,로잉머신,0.9999099
+fitness_1bada4d47985b731de1e57d5,6,로잉머신,Z89,clip_600f216c314caedb61334121,D,6,True,로잉머신,0.99994314
+fitness_1bb41e2e849775a20843a8a8,6,로잉머신,Z89,clip_147cb54367edc54e11823711,D,6,True,로잉머신,0.9992023
+fitness_1c678cbffa5fde0a30497282,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,A,8,True,바벨 런지,0.99982244
+fitness_1c6c198bfab13f44028377af,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,E,8,True,바벨 런지,0.9998795
+fitness_1c75bdf15e9e1632956b86e5,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,C,5,True,랫풀 다운,0.9977234
+fitness_1c75cb04ca24a54173e07953,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,A,1,True,니푸쉬업,0.9999995
+fitness_1c8f3e7be7cd2493bd217599,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,A,1,True,니푸쉬업,0.9999999
+fitness_1c98091d73211b8b5ac35727,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,D,2,True,덤벨 벤트오버 로우,0.999913
+fitness_1d26633c210dd89a2ba2c64d,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,E,8,True,바벨 런지,0.9999591
+fitness_1d337a2485d1d896df2394f2,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,E,8,True,바벨 런지,0.99998176
+fitness_1defc3182edd8569697c51f5,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,D,1,True,니푸쉬업,0.9992111
+fitness_1df2faced2ca28f013bb1671,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,D,11,True,케이블 크런치,0.9968624
+fitness_1e0cf238622f3d2d5117a252,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,C,4,True,라잉 레그 레이즈,0.9948088
+fitness_1e1e15d0f51d6ae6f8a14bb5,2,덤벨 벤트오버 로우,Z23,clip_555e5ac29dd4e1061996ac0f,A,2,True,덤벨 벤트오버 로우,0.9600116
+fitness_1e4693d5901e96e52a27ecbf,3,딥스,Z89,clip_46cc528e17019b4118056236,A,3,True,딥스,0.9999082
+fitness_1e64f1e55c075d50189f28ef,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,C,3,True,딥스,0.99889874
+fitness_1e77c1dbb42de38498c6bb1c,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,C,6,True,로잉머신,0.9999695
+fitness_1e888487edb73a2d1450aa54,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,D,10,True,바이시클 크런치,0.99712175
+fitness_1e9af6912d9df147f11e42b8,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,A,4,True,라잉 레그 레이즈,0.8493848
+fitness_1eecfecfab050f26ad950664,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,E,8,True,바벨 런지,0.99983203
+fitness_1f50c82fcfac0818d25c1ace,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,C,5,True,랫풀 다운,0.9998956
+fitness_1f7222c7af8d80eb114a12d7,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,B,2,True,덤벨 벤트오버 로우,0.9988832
+fitness_1f8329ed749df9a4f676e436,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,E,6,True,로잉머신,0.9999907
+fitness_1f9822165f907cd6fe1da438,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,D,3,True,딥스,0.99931633
+fitness_1fc1eeeb26b3083c9c73d779,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,D,10,True,바이시클 크런치,0.9988438
+fitness_2065d084a26007b5e5b9cc83,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,A,4,True,라잉 레그 레이즈,0.6163884
+fitness_206bc8581c7452381fdb4621,6,로잉머신,Z89,clip_600f216c314caedb61334121,B,6,True,로잉머신,0.9999945
+fitness_206dd29021bec306e5e2cae6,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,D,1,True,니푸쉬업,0.99986243
+fitness_20854b56830137f6170c37ae,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,D,2,True,덤벨 벤트오버 로우,0.9966209
+fitness_20c4ce92a41c62ac11968567,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,D,2,True,덤벨 벤트오버 로우,0.99602604
+fitness_211a81a791b363b89273d5f7,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,C,1,True,니푸쉬업,0.99999845
+fitness_21365622be0c256f2e89fc1d,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,D,10,False,바이시클 크런치,0.86656433
+fitness_2181cc9d252b4f18e03f4d91,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,E,7,True,바벨 데드리프트,0.9811311
+fitness_2189930c9b093e5ab5b0b6de,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,E,8,True,바벨 런지,0.9999368
+fitness_21e2254eb8a573eb3b108fdd,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,A,2,True,덤벨 벤트오버 로우,0.98761845
+fitness_22247e9115101d7bd72d4e74,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,E,1,True,니푸쉬업,0.9998167
+fitness_22da465ccd1e936f6f5416e1,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,E,1,True,니푸쉬업,0.99996483
+fitness_22e5cfd7fe9b3c3b732dd50c,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,A,10,False,바이시클 크런치,0.9423345
+fitness_22ef4d2bb6ef7011a9564e30,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,C,7,True,바벨 데드리프트,0.99916255
+fitness_23438c020a40e7d86cee3c07,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,D,8,True,바벨 런지,0.9994435
+fitness_23454b388b678ad7babca22d,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,C,4,True,라잉 레그 레이즈,0.99568874
+fitness_2403826389cae0182842d1dc,2,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,E,8,False,바벨 런지,0.5978169
+fitness_2423096ac38243bc1a74d661,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,E,8,False,바벨 런지,0.9785299
+fitness_246419fe7e89e42dba021d5f,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,E,10,True,바이시클 크런치,0.96376085
+fitness_24f223bdb170fb72e0f4ad19,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,D,1,True,니푸쉬업,0.9993099
+fitness_2505d2de475268710aa08a8a,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,C,4,True,라잉 레그 레이즈,0.9867621
+fitness_252738ef3e39dd47705c13bd,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,A,7,True,바벨 데드리프트,0.5780229
+fitness_25a9915aee8ae648b751a4ba,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,E,7,True,바벨 데드리프트,0.8234227
+fitness_25c38f20cf84eba6ea1cf300,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,D,4,True,라잉 레그 레이즈,0.9798606
+fitness_25d29467afcd84b895d4d7ca,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,E,8,True,바벨 런지,0.9998646
+fitness_25f58d4492fe7c8a759cd0c7,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,D,3,True,딥스,0.99983335
+fitness_25fc0bebb006576e4d8a180a,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,A,11,True,케이블 크런치,0.8231407
+fitness_2608e8617f0ccb2da9be8313,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,B,8,True,바벨 런지,0.9999596
+fitness_26168cd4f74f9a4116dbb9a0,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,B,8,False,바벨 런지,0.72237843
+fitness_26d5207ef4202b1e1dae2e73,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,A,6,True,로잉머신,0.99984837
+fitness_26f4ee1a707befc8d979303c,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,D,6,True,로잉머신,0.9999647
+fitness_27286ad69421d13e99b1092e,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,C,7,False,바벨 데드리프트,0.44221234
+fitness_27990cbf6c16145d3112090a,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,D,6,True,로잉머신,0.9987381
+fitness_27df0e6bf447bfc9a9e9ba33,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,E,2,True,덤벨 벤트오버 로우,0.976014
+fitness_2808638f732ec74aa470ad32,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,A,7,False,바벨 데드리프트,0.52873725
+fitness_280e961c968813baf743f1f6,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,A,8,True,바벨 런지,0.9943936
+fitness_282d61c099f514276cfdd91c,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,B,8,True,바벨 런지,0.99999857
+fitness_283109dc3e4bdf9a1e192206,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,E,6,True,로잉머신,0.99990404
+fitness_2892895ed1f29becc083dec6,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,D,7,False,바벨 데드리프트,0.9999417
+fitness_2899ff2dd9ef51bc5ac0e63b,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,A,3,True,딥스,0.9991374
+fitness_289f13c2fb90df9c9d8e325e,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,B,4,True,라잉 레그 레이즈,0.82971275
+fitness_28ab701f2c5fffe1bd4dd17f,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,E,2,True,덤벨 벤트오버 로우,0.85199195
+fitness_28d0dbdce063ac735ca5359e,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,B,6,True,로잉머신,0.99998605
+fitness_2937dd0eb2b1f7bc190b0a6a,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,E,1,True,니푸쉬업,0.99849534
+fitness_29927809a2425fa07448e44e,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,C,5,True,랫풀 다운,0.9998658
+fitness_299e330762bedddc414507e6,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,B,4,True,라잉 레그 레이즈,0.98943275
+fitness_29b7334f6a238e6be71a33f6,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,C,11,True,케이블 크런치,0.9612661
+fitness_29f437fabd2200e10fc25e5a,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,A,7,True,바벨 데드리프트,0.978429
+fitness_2a50fbb51f4c73175a393b73,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,A,1,True,니푸쉬업,0.99999964
+fitness_2a7a7d782530a812b868033e,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,C,7,True,바벨 데드리프트,0.9998016
+fitness_2a7de1f404c5b36384918e23,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,B,1,True,니푸쉬업,0.9997949
+fitness_2abb015bd5bfc249ee825e7c,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,B,0,True,Y - Exercise,0.9963982
+fitness_2aecf7a8b78e75f78f5c593e,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,E,7,True,바벨 데드리프트,0.9955928
+fitness_2b1f2acd117369a309652d80,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,D,1,True,니푸쉬업,0.9995741
+fitness_2b219944e5bc7fbac6dec576,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,B,4,True,라잉 레그 레이즈,0.9931292
+fitness_2bad3fe4afb387e2435e3471,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,B,1,True,니푸쉬업,0.9969663
+fitness_2bf6f9965c60a7a5b583900a,0,Y - Exercise,Z62,clip_3f9afa805d5e80cbcf922aa6,D,0,True,Y - Exercise,0.9978109
+fitness_2c4c6d522a02f2a529e80530,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,A,7,True,바벨 데드리프트,0.80316687
+fitness_2c57b160b84875c317ca129a,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,C,5,True,랫풀 다운,0.99979
+fitness_2c7b3ae8b2d542c437b5c5f3,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,D,7,True,바벨 데드리프트,0.9993734
+fitness_2cac5a16b90fcbcd36f9d34a,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,C,7,True,바벨 데드리프트,0.9977489
+fitness_2cce2ca009446933139ae246,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,E,0,True,Y - Exercise,0.9964743
+fitness_2d67392fc8410fc4204fdc1d,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,B,11,True,케이블 크런치,0.9991497
+fitness_2d9740c93d474db0aede05c0,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,B,6,True,로잉머신,0.99989104
+fitness_2dbb2fb8d4876b499248e64b,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,E,5,True,랫풀 다운,0.99999833
+fitness_2dbd682a9e5607ffebec5743,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,C,2,True,덤벨 벤트오버 로우,0.99214435
+fitness_2e18179c1b89b9b4ffda272a,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,D,0,True,Y - Exercise,0.996698
+fitness_2e38e2e2aec5263fde07b943,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,B,8,True,바벨 런지,0.99998665
+fitness_2e6307459101af77e3ab5797,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,C,4,True,라잉 레그 레이즈,0.9927291
+fitness_2e648b12261629535f8502dc,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,B,3,True,딥스,0.9997092
+fitness_2e6d731ee56dd046b53e9610,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,B,0,True,Y - Exercise,0.996748
+fitness_2e86cb64bf6cbdfcceddde92,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,D,3,True,딥스,0.99956435
+fitness_2ebb10c2b1f0c630ee04edd8,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,B,8,True,바벨 런지,0.9998933
+fitness_2ee56ca797b3ae7eb0d951d5,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,A,8,True,바벨 런지,0.99993324
+fitness_2f11503bd06fbf24b3531058,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,E,5,True,랫풀 다운,0.9999994
+fitness_2f425d735dff8d97f61a055f,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,C,1,True,니푸쉬업,0.9982658
+fitness_2f5129f4717153a8d52eec82,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,A,5,True,랫풀 다운,0.9989543
+fitness_2f58540439f73258dbc2b98b,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,D,0,True,Y - Exercise,0.998884
+fitness_2f66fdd26528c004bce3a32a,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,B,6,True,로잉머신,0.99999464
+fitness_2fd7a8d5f8e03c2851d45ffa,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,A,5,True,랫풀 다운,0.9998888
+fitness_2feeb070f813fa911860e99d,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,D,1,True,니푸쉬업,0.99984324
+fitness_2ffad0fad678cc15aecc6080,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,A,1,True,니푸쉬업,0.9999144
+fitness_3016e5a061860e72552301cc,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,E,7,True,바벨 데드리프트,0.85868466
+fitness_3098cf3dfd85121fa6c4bc8c,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,A,6,True,로잉머신,0.9999708
+fitness_30b028f933bd077c71dfc885,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,A,1,True,니푸쉬업,0.99990106
+fitness_30cfa6eeed7994b5b3104613,2,덤벨 벤트오버 로우,Z23,clip_555e5ac29dd4e1061996ac0f,A,7,False,바벨 데드리프트,0.8611994
+fitness_30eec4e279e3a2f6f7500955,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,A,1,True,니푸쉬업,0.9985328
+fitness_31699a1ada6f8d3b9bf7f4ad,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,C,7,True,바벨 데드리프트,0.9995995
+fitness_31cd80df0eb651e5482502d2,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,A,8,True,바벨 런지,0.99991906
+fitness_321438d9b8f9e6a498c220a4,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,A,7,True,바벨 데드리프트,0.99945587
+fitness_3218007d1d9c1a421b4c2fe3,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,E,8,True,바벨 런지,0.9991167
+fitness_322cbfa9146bbe89d14bb063,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,C,4,True,라잉 레그 레이즈,0.99683017
+fitness_328c029ff7b29fbacdb3196b,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,C,2,True,덤벨 벤트오버 로우,0.9961804
+fitness_32aff2114f1ff9a44c55e0e3,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,B,7,True,바벨 데드리프트,0.99992454
+fitness_330f87e35bb7a1c32ec1e53f,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,B,2,True,덤벨 벤트오버 로우,0.9973794
+fitness_3368ae6c5f70faedf247dfa5,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,C,5,True,랫풀 다운,0.9995902
+fitness_338155b70db00f1ff53761e4,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,E,6,True,로잉머신,0.99997044
+fitness_33c5d3416c7c6db308f9dc6a,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,E,4,True,라잉 레그 레이즈,0.54353446
+fitness_33e2812df1e03026e1679956,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,A,9,False,바벨 로우,0.73966193
+fitness_33ec66204c5312dfc3cdfbe0,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,A,8,True,바벨 런지,0.9993936
+fitness_34e930f534fa358cf3e00e24,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,B,5,True,랫풀 다운,0.9994709
+fitness_34fed8d8d44086fe028854cc,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,E,5,True,랫풀 다운,0.99999416
+fitness_3508bdbc32446ae792985024,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,A,8,True,바벨 런지,0.84162384
+fitness_3530182240c253b05639fb6e,6,로잉머신,Z89,clip_600f216c314caedb61334121,B,6,True,로잉머신,0.99995065
+fitness_35443683403479f3508f1332,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,E,6,True,로잉머신,0.9999485
+fitness_35452ada0d928941b448e7d7,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,E,7,True,바벨 데드리프트,0.99260336
+fitness_3559e3ea9daf37a2a3fbbc2c,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,A,3,True,딥스,0.99902594
+fitness_356714e89918f32e809201e6,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,E,10,True,바이시클 크런치,0.9931677
+fitness_35842617658e4740bf2099dc,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,B,8,True,바벨 런지,0.9999968
+fitness_35871a64b37e1c2b289bfb2f,2,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,A,8,False,바벨 런지,0.75470036
+fitness_359257092ed34356918dbd04,2,덤벨 벤트오버 로우,Z23,clip_b3b4e91b6e0084688f3250fb,D,2,True,덤벨 벤트오버 로우,0.97766876
+fitness_360f5fccc37cab8cd20ac20d,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,A,1,True,니푸쉬업,0.9997547
+fitness_362905b68e85c610675fee57,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,B,1,True,니푸쉬업,0.99997914
+fitness_36391d55eaa5cec0d51a6b50,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,A,9,True,바벨 로우,0.8156288
+fitness_36547ebd7f1ddc2b3726e295,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,E,2,True,덤벨 벤트오버 로우,0.7893633
+fitness_367d4a97311e9d3b0c19cf8b,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,D,1,True,니푸쉬업,0.9987207
+fitness_36bbc9fc5a66efd159dafa34,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,D,1,True,니푸쉬업,0.99970204
+fitness_36c5b06cba3f562a9d607b4b,7,바벨 데드리프트,Z23,clip_092d3eb72ec1ba77f1b6ca9b,D,7,True,바벨 데드리프트,0.9996333
+fitness_36f6fc80ff3a9c04fab5516e,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,A,9,True,바벨 로우,0.47285828
+fitness_371ed0807c0646550fca9bff,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,D,5,True,랫풀 다운,0.9999777
+fitness_373a0318f6c6b26dff8e98b7,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,B,3,True,딥스,0.99993384
+fitness_378660b3c2bb5ff9ded4d083,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,C,7,True,바벨 데드리프트,0.9904288
+fitness_378d1a028752cbdc88773d94,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,C,1,True,니푸쉬업,0.9994448
+fitness_379a9d15f34074338bcb78a3,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,B,3,True,딥스,0.9998559
+fitness_379d3936e608b2ceac5868ee,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,C,1,True,니푸쉬업,0.99931276
+fitness_37d00ade344625fc9b274599,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,B,1,True,니푸쉬업,0.99999607
+fitness_37f95c17e1057038b10da111,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,A,8,True,바벨 런지,0.9992724
+fitness_3806f4ab716dc1b4f4d969bb,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,A,7,False,바벨 데드리프트,0.60500664
+fitness_3858d2cbcdaf4ace11a9653d,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,C,3,True,딥스,0.9998266
+fitness_3877dbce9036c0891deec89c,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,C,6,True,로잉머신,0.99999595
+fitness_3880a67992be3c038dd014c2,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,C,7,True,바벨 데드리프트,0.9352863
+fitness_38f4685f5880568e18f8dfd1,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,E,7,True,바벨 데드리프트,0.9948783
+fitness_391892e48fe062e4ce32950a,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,E,11,True,케이블 크런치,0.99947435
+fitness_397be7df450f0842f35f4995,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,A,7,True,바벨 데드리프트,0.891205
+fitness_397be8b564143ea313ecb7c1,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,B,2,True,덤벨 벤트오버 로우,0.9999422
+fitness_39845f13baa3aa44a3610ace,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,D,7,True,바벨 데드리프트,0.9958599
+fitness_399c42b485ca44d8707f9700,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,E,1,True,니푸쉬업,0.9999994
+fitness_3a0d14a883347dd9f74c0ad2,2,덤벨 벤트오버 로우,Z23,clip_239585909d701160243c16bd,E,2,True,덤벨 벤트오버 로우,0.9956328
+fitness_3a2a0ec3c723a279be91bd77,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,B,4,True,라잉 레그 레이즈,0.94567883
+fitness_3a2d7d0dec8806430ba1c0e3,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,E,6,True,로잉머신,0.9997042
+fitness_3a4287b3a4eb8a11229ab64c,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,E,7,True,바벨 데드리프트,0.9966799
+fitness_3a8faadc588660173dcacc36,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,C,1,True,니푸쉬업,0.9998919
+fitness_3ab4d206b3f5a5b88dd628ee,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,E,3,True,딥스,0.9994854
+fitness_3b048ce475dc06fe8e54ec48,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,B,2,True,덤벨 벤트오버 로우,0.99946505
+fitness_3b2c6aaf020b07912dfe26bd,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,B,10,True,바이시클 크런치,0.99015653
+fitness_3b4ae79c7a3abe4f0f4a2b48,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,C,6,True,로잉머신,0.9999751
+fitness_3b4fa0e6b21d2b5c1116586a,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,D,4,True,라잉 레그 레이즈,0.9978561
+fitness_3b639eb1b887c218ebf09aca,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,E,8,True,바벨 런지,0.9997739
+fitness_3b7acea5ca4d4d0c95f5b389,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,C,2,True,덤벨 벤트오버 로우,0.98702973
+fitness_3b960d7a4dbcd974152417e4,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,B,9,True,바벨 로우,0.8286022
+fitness_3b9b615944ad6b7954fe8559,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,D,8,True,바벨 런지,0.99991333
+fitness_3bac40652ecd0716ae0ad1d4,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,C,4,True,라잉 레그 레이즈,0.9877203
+fitness_3bc78657a0d03ec2b0086028,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,B,8,True,바벨 런지,0.999985
+fitness_3c22d5c5691bc583a2dc9527,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,D,2,True,덤벨 벤트오버 로우,0.99991524
+fitness_3c4256af9d23f62b6eff1c29,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,E,4,True,라잉 레그 레이즈,0.98728395
+fitness_3c42cdbacfc967caf0c911fa,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,A,10,True,바이시클 크런치,0.9742158
+fitness_3c46e7395458deb37f3783c5,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,A,2,True,덤벨 벤트오버 로우,0.9950355
+fitness_3c58836e82fe90a07e3156b7,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,E,8,True,바벨 런지,0.9980572
+fitness_3c5ab68cff1e6a74d1b01c64,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,D,4,True,라잉 레그 레이즈,0.9374492
+fitness_3cb1f6a1d6ec8593abb299d8,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,D,1,True,니푸쉬업,0.99974126
+fitness_3cc394f1d456bfda1cde7590,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,B,5,True,랫풀 다운,0.99975115
+fitness_3d04d2868731fcf8c472a719,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,C,4,True,라잉 레그 레이즈,0.99673957
+fitness_3d4e576eb19a11e22a1e2a3a,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,D,6,True,로잉머신,0.9998745
+fitness_3d6e5d8506df2c1c6a88a43e,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,E,5,True,랫풀 다운,0.9999229
+fitness_3d95f936ffdd40635e8c0557,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,B,11,True,케이블 크런치,0.99915636
+fitness_3db3ce9447cdce18c240e256,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,C,6,True,로잉머신,0.99718213
+fitness_3dd4ae67ba808e24d6ba8389,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,D,2,True,덤벨 벤트오버 로우,0.9975823
+fitness_3ddd4164f2a33bf7ecf16038,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,B,10,True,바이시클 크런치,0.9749162
+fitness_3df7f9977c500313355f891d,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,A,3,True,딥스,0.9998826
+fitness_3e7d9b5428ffde09295a0a46,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,B,3,True,딥스,0.99901366
+fitness_3e87647265e45eeb18bd3343,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,C,6,True,로잉머신,0.9999504
+fitness_3e9a8118682d4d05644438f4,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,D,7,True,바벨 데드리프트,0.99266315
+fitness_3ebb18d55bfe1f35b22c10d4,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,C,1,True,니푸쉬업,0.9990368
+fitness_3ec1f9203b27fe53dde4de73,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,E,1,True,니푸쉬업,0.9999993
+fitness_3ed1355bc02152044e4b2dc9,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,B,1,True,니푸쉬업,0.9999176
+fitness_3ee075ed9df32ef36d48b205,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,A,6,True,로잉머신,0.9997074
+fitness_3eeceb2145e5e2d19d126e00,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,A,0,True,Y - Exercise,0.91325927
+fitness_3ef1928645b1494bf93aa3d9,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,E,7,True,바벨 데드리프트,0.99626225
+fitness_3efe9933eda55348047e17f1,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,D,2,True,덤벨 벤트오버 로우,0.99265844
+fitness_3f0e0fd4be591edbf3810198,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,A,1,True,니푸쉬업,0.99999404
+fitness_3f44fde90b2444063a0acd3f,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,D,5,True,랫풀 다운,0.99982893
+fitness_3f53867103cba0d2a97886ab,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,B,4,True,라잉 레그 레이즈,0.9388757
+fitness_4015cf87cf8956de1842f337,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,B,6,True,로잉머신,0.9999161
+fitness_407a40d11729035f2e09a198,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,E,6,True,로잉머신,0.9997038
+fitness_40fe4609716e00f7bbe54544,2,덤벨 벤트오버 로우,Z23,clip_48fdbfa0c838c923657cde54,C,2,True,덤벨 벤트오버 로우,0.9988212
+fitness_4139a5792353c358905080a4,1,니푸쉬업,Z62,clip_10813678011748551bc13238,B,1,True,니푸쉬업,0.9999778
+fitness_4172779c0f208cb119e193b1,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,C,11,True,케이블 크런치,0.4669074
+fitness_4188ccde3a06dcf73d09bebe,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,B,3,True,딥스,0.99979335
+fitness_418d4985d7914fd8c0c6c4ed,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,E,4,True,라잉 레그 레이즈,0.9814755
+fitness_41dcdf0498fc2929bb8daa6c,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,E,6,True,로잉머신,0.9999455
+fitness_422c66327875ac7be3bb44a8,0,Y - Exercise,Z62,clip_3f9afa805d5e80cbcf922aa6,B,0,True,Y - Exercise,0.99874663
+fitness_423daffae0308d8c1af9e602,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,D,2,True,덤벨 벤트오버 로우,0.9968657
+fitness_426172b89e56d1de1e90e210,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,C,4,True,라잉 레그 레이즈,0.99877864
+fitness_429712aad90a5ab0cbf20820,3,딥스,Z89,clip_46cc528e17019b4118056236,E,3,True,딥스,0.9997197
+fitness_42972ba28cc7ef25e01bfa2e,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,E,3,True,딥스,0.9996823
+fitness_42b21bea0a835da9eafc23de,9,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,D,9,True,바벨 로우,0.81662935
+fitness_432f60b4a0a4b538ad658c1c,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,E,4,True,라잉 레그 레이즈,0.98259765
+fitness_433d20e66dee7c98e9510ae4,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,A,3,True,딥스,0.9986903
+fitness_43de0b43987a335bdf8cb0a7,0,Y - Exercise,Z62,clip_3f9afa805d5e80cbcf922aa6,E,0,True,Y - Exercise,0.9913892
+fitness_43f74bfda8f37b6f8efbd2e0,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,C,1,True,니푸쉬업,0.9999714
+fitness_446a8f9132e2c855d264f9b5,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,B,7,False,바벨 데드리프트,0.9356862
+fitness_449e0b0c95653a1218de983c,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,A,5,True,랫풀 다운,0.9996742
+fitness_44a1c11df779e4f33bb0bac6,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,C,7,True,바벨 데드리프트,0.99983156
+fitness_44c993957508756efefe7086,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,B,11,True,케이블 크런치,0.9973055
+fitness_4517cd6f9e2710e70abc53c9,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,A,11,True,케이블 크런치,0.9903922
+fitness_45185a3b7603deec0fa83c5c,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,E,9,True,바벨 로우,0.5519572
+fitness_4540c8e9268c3efccf8d6c9a,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,B,4,True,라잉 레그 레이즈,0.99059814
+fitness_4547876400ea171f6bba5b01,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,B,8,True,바벨 런지,0.9999279
+fitness_454fb9a332ce22404ee07419,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,A,6,True,로잉머신,0.9998646
+fitness_4556a4c06134441f142e6b52,2,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,B,2,True,덤벨 벤트오버 로우,0.9569166
+fitness_456535aa29730710ddfda970,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,C,6,True,로잉머신,0.999908
+fitness_457046987458efdfda32f97a,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,A,10,False,바이시클 크런치,0.9356628
+fitness_45f868d88c2f9b5b26f5f140,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,E,4,True,라잉 레그 레이즈,0.9701396
+fitness_466e942fe2a13f4ce8492243,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,E,1,True,니푸쉬업,0.9967181
+fitness_46a3d444ac665b6e2bc22bc0,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,A,4,True,라잉 레그 레이즈,0.56258255
+fitness_46f4e535f3516d257fadf9e2,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,B,7,True,바벨 데드리프트,0.99184954
+fitness_46fc841c9f96d790e8fb423d,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,B,4,True,라잉 레그 레이즈,0.9457524
+fitness_47125af97da104277252690a,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,D,7,True,바벨 데드리프트,0.9553989
+fitness_47c77afccd29aeadef4d5777,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,A,6,True,로잉머신,0.99995935
+fitness_47e79cab983563a7c77c35e2,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,A,4,True,라잉 레그 레이즈,0.90531737
+fitness_485ef2a8645b5bec9ef049f1,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,A,7,True,바벨 데드리프트,0.94764525
+fitness_490019d5dbd08e7416c2d11c,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,C,2,True,덤벨 벤트오버 로우,0.9799504
+fitness_492c26cdfc380f7c156d10f6,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,C,8,True,바벨 런지,0.97586435
+fitness_494f962b7051e35dc9f828d8,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,A,4,True,라잉 레그 레이즈,0.8320029
+fitness_49822c52c8cc20cdd92a8a25,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,D,1,True,니푸쉬업,0.9998672
+fitness_499a7a47eaa1a777fdcac215,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,A,5,True,랫풀 다운,0.999602
+fitness_49e138f59c8688b3be38c2bd,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,A,6,True,로잉머신,0.99980193
+fitness_4a1d3a5a1f660407475334ae,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,A,8,True,바벨 런지,0.999835
+fitness_4aa2c269c2a5ace736579586,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,C,10,True,바이시클 크런치,0.9868455
+fitness_4aeb52f9dc05b16084899999,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,D,6,True,로잉머신,0.99973756
+fitness_4afb94c80f6ca67bdb7d3bb7,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,B,2,True,덤벨 벤트오버 로우,0.9970499
+fitness_4aff21d60a664d9ca5e95ef1,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,E,0,True,Y - Exercise,0.9967051
+fitness_4b47f96f163a398a71871825,2,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,E,2,True,덤벨 벤트오버 로우,0.99101615
+fitness_4b91484ebcdc4d0a79d1c3ed,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,A,1,True,니푸쉬업,0.99999523
+fitness_4c00818ba7bf79c35fd97444,1,니푸쉬업,Z62,clip_10813678011748551bc13238,B,1,True,니푸쉬업,0.99862385
+fitness_4c164cd291b713e351dd8b90,7,바벨 데드리프트,Z23,clip_092d3eb72ec1ba77f1b6ca9b,B,7,True,바벨 데드리프트,0.999874
+fitness_4c3cc8dc94d91e6936ea1737,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,D,7,True,바벨 데드리프트,0.96393603
+fitness_4c4a908ec277e9563bb888c1,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,E,1,True,니푸쉬업,0.9992594
+fitness_4c68b8162cb66e8ef22867cf,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,C,8,True,바벨 런지,0.99958307
+fitness_4ca0da9bb2f1a2cd9324ddda,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,D,8,True,바벨 런지,0.9997396
+fitness_4cac66d32037230d7b91f7fb,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,D,10,True,바이시클 크런치,0.99909556
+fitness_4cbdedf84b597832748662f3,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,A,10,True,바이시클 크런치,0.93525636
+fitness_4cf0838fe6d334d2fac67766,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,E,2,True,덤벨 벤트오버 로우,0.9965125
+fitness_4d0626eb754740059f6c083f,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,D,1,True,니푸쉬업,0.9986457
+fitness_4d1238468f768da4a5638fb8,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,C,8,True,바벨 런지,0.9995091
+fitness_4d33279b5b30970d90a9c686,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,D,7,True,바벨 데드리프트,0.94767684
+fitness_4da16cb8096b0127b2b07202,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,A,9,True,바벨 로우,0.4957345
+fitness_4db885541c19e46ada4368f0,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,B,1,True,니푸쉬업,0.9998964
+fitness_4dbec7756ce02f88ca11f370,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,B,9,True,바벨 로우,0.70466703
+fitness_4e13a340b00c3e11975b8051,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,C,8,True,바벨 런지,0.9998541
+fitness_4e8aa75346747229cfe07c80,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,C,6,True,로잉머신,0.99989355
+fitness_4ea93800630788a07ff22255,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,E,8,True,바벨 런지,0.9997956
+fitness_4f011dbe41ac3c4630b760ff,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,A,6,True,로잉머신,0.99997973
+fitness_4f0f1913ca54c0bc84b48802,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,C,4,True,라잉 레그 레이즈,0.9946668
+fitness_4f2406a52cead0785a776dc7,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,A,4,True,라잉 레그 레이즈,0.6904299
+fitness_4f6a429a49e344982028c509,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,C,10,True,바이시클 크런치,0.99436355
+fitness_4f884b30cf41d64204cb44d5,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,C,0,True,Y - Exercise,0.9997322
+fitness_4fced11e81210793f66981d7,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,E,6,True,로잉머신,0.9998011
+fitness_5028d5df398d032b97854e67,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,E,8,False,바벨 런지,0.5632555
+fitness_505baeb273871b7ba8acca48,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,C,2,False,덤벨 벤트오버 로우,0.89744925
+fitness_505cc106dd9a7ae249c34fb7,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,A,1,True,니푸쉬업,0.99916434
+fitness_5060a3e40589ab34ad441ee0,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,B,2,True,덤벨 벤트오버 로우,0.999877
+fitness_5071b6ac946f390bc1cff44c,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,E,0,True,Y - Exercise,0.99273574
+fitness_5077365559f1c14eb37eef51,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,E,3,True,딥스,0.99989176
+fitness_50b3142797008179a6d4974a,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,A,3,True,딥스,0.9961953
+fitness_50b6ad82652189c1de47f300,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,C,1,True,니푸쉬업,0.99999905
+fitness_514d58a812ac80650b1d3437,2,덤벨 벤트오버 로우,Z23,clip_b3b4e91b6e0084688f3250fb,D,2,True,덤벨 벤트오버 로우,0.99992526
+fitness_51792dd902a8944b2869b2fc,2,덤벨 벤트오버 로우,Z23,clip_b3b4e91b6e0084688f3250fb,B,2,True,덤벨 벤트오버 로우,0.99953294
+fitness_51b21ecdde478658d571a906,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,C,7,True,바벨 데드리프트,0.9645014
+fitness_51ffc1b49ebb2e1d26456b25,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,B,2,True,덤벨 벤트오버 로우,0.9997366
+fitness_5281a6668733b93553f4bbff,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,B,5,True,랫풀 다운,0.99855095
+fitness_5286c2d6062105fc3fa0fc65,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,B,5,True,랫풀 다운,0.99947256
+fitness_52d0541bc8481616a9f6dfeb,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,D,6,True,로잉머신,0.99986696
+fitness_53803c2138c0ce36c613c4af,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,A,9,True,바벨 로우,0.8634302
+fitness_53a61307e1effd0927ab8d09,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,C,8,True,바벨 런지,0.9999962
+fitness_53a658418ed6e7efca2a9d3f,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,D,4,True,라잉 레그 레이즈,0.7432775
+fitness_53a6baec426d60c9b417e335,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,A,6,True,로잉머신,0.99993145
+fitness_53aa9e4575faba869a8ebcca,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,A,1,True,니푸쉬업,1.0
+fitness_53bc77108fcae418c74516a3,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,A,8,True,바벨 런지,0.99317694
+fitness_53d7ed405723b19cc7ef07b5,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,D,7,True,바벨 데드리프트,0.99932253
+fitness_53dbf7309a0c7aad04989d22,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,A,8,True,바벨 런지,0.9947936
+fitness_5405e92d5088b62b39b145f3,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,D,1,True,니푸쉬업,0.99979824
+fitness_5471900b282361a86e97f7f2,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,C,8,True,바벨 런지,0.99779886
+fitness_54873ae45b80bbb672b62968,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,B,2,True,덤벨 벤트오버 로우,0.99949336
+fitness_54be36847ee8ad2b45e3a243,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,D,1,True,니푸쉬업,0.9996438
+fitness_54c11f4682a7633c4ad10bd4,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,C,7,False,바벨 데드리프트,0.7028706
+fitness_54cd3cf36f599be210051964,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,D,5,True,랫풀 다운,0.9999938
+fitness_54e5404c0dd82a4863759a06,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,C,7,True,바벨 데드리프트,0.9953199
+fitness_54ee44e2a0d784e5ca4922f2,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,B,6,True,로잉머신,0.9999932
+fitness_54fe1c26e811fd1ead99f951,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,E,6,True,로잉머신,0.9962908
+fitness_5505295a59e34de5d50d0d28,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,B,8,True,바벨 런지,0.99995804
+fitness_553de3131d4380c1fd19713c,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,A,8,True,바벨 런지,0.99880743
+fitness_55454cbc963679da226fabe5,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,D,9,True,바벨 로우,0.8411892
+fitness_554e1211a2660962c3d925ea,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,D,10,True,바이시클 크런치,0.98420113
+fitness_55591c4f106709db91b52887,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,D,5,True,랫풀 다운,0.9999534
+fitness_557231e00b7b7494eb555bb6,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,D,6,True,로잉머신,0.9997801
+fitness_5575b849be575907e03427bf,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,D,7,True,바벨 데드리프트,0.99937326
+fitness_55cac197c13647a8edbc6179,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,D,5,True,랫풀 다운,0.9999516
+fitness_5610b47edcc17925a93a024c,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,C,4,True,라잉 레그 레이즈,0.82218707
+fitness_563bb1b678e9664899f1c701,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,E,8,True,바벨 런지,0.9995735
+fitness_5688eca01da8a4ed12f03991,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,B,5,True,랫풀 다운,0.9983222
+fitness_568db59e7e00aa04778d0e51,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,D,0,True,Y - Exercise,0.99876344
+fitness_569c260b328506b0532588a5,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,B,0,True,Y - Exercise,0.99979144
+fitness_56c34d204af2cd46624970ef,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,A,1,True,니푸쉬업,0.99980694
+fitness_56fab232fb64063d614f9151,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,D,3,True,딥스,0.9994684
+fitness_5707dba2593c100f058e0ef7,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,C,7,True,바벨 데드리프트,0.9836194
+fitness_571612009cd6b39fc7de4771,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,C,6,True,로잉머신,0.9999852
+fitness_5722c203f0c01f907792a99d,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,C,6,True,로잉머신,0.99963915
+fitness_5774833c14f71a5b3b1d6ba9,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,D,2,True,덤벨 벤트오버 로우,0.9996424
+fitness_57768af991fab191d411ce28,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,B,7,True,바벨 데드리프트,0.87818617
+fitness_579278013f13d36ff2d3e96f,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,B,2,True,덤벨 벤트오버 로우,0.9992188
+fitness_5796adc9b26d814d04879667,7,바벨 데드리프트,Z23,clip_092d3eb72ec1ba77f1b6ca9b,A,7,True,바벨 데드리프트,0.99975544
+fitness_5801217b1356495115ef3cab,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,C,0,True,Y - Exercise,0.99792224
+fitness_5813a41f55b348790049a83b,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,A,11,True,케이블 크런치,0.99447745
+fitness_5825bba38dd01ffbf00a9933,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,B,0,True,Y - Exercise,0.9964485
+fitness_582acea2de93c80df84d1a32,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,A,6,True,로잉머신,0.9996691
+fitness_58540ef1294e30ac57ce8544,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,A,11,True,케이블 크런치,0.9965162
+fitness_58652cf39ad23228caac0fcf,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,B,6,True,로잉머신,0.9998785
+fitness_589f10a003de622bed3980eb,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,B,3,True,딥스,0.9999354
+fitness_58dcd0724d23f9e1d5253008,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,B,4,True,라잉 레그 레이즈,0.90513897
+fitness_591fa949c786223000b3883e,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,A,3,True,딥스,0.99995613
+fitness_592163a960de1b8d7d171c9a,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,B,6,True,로잉머신,0.9999881
+fitness_594caa812a5ae4f2557521ea,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,C,0,True,Y - Exercise,0.9991353
+fitness_596078fc4e769132cbb760f4,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,D,7,True,바벨 데드리프트,0.99603695
+fitness_5997f15550738fe4bf91e11c,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,B,2,True,덤벨 벤트오버 로우,0.99987185
+fitness_59d858e8fa16374a617cb144,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,D,11,True,케이블 크런치,0.94544923
+fitness_5a0116271f3282a8a05257e2,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,D,0,True,Y - Exercise,0.9989035
+fitness_5a07515bf77b817ed44e1f6d,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,E,7,False,바벨 데드리프트,0.97583526
+fitness_5a1d4f7f1621e8c611d16e8a,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,A,2,True,덤벨 벤트오버 로우,0.91935086
+fitness_5a406194c83e41ea41180aed,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,E,8,True,바벨 런지,0.999987
+fitness_5a67a1eabbb48370e1396a73,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,A,5,True,랫풀 다운,0.9998784
+fitness_5a6c5774a7292c161a2259a1,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,B,3,True,딥스,0.9997676
+fitness_5a9ffdac2b4cbcd604e8e926,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,A,3,True,딥스,0.99974555
+fitness_5ab3ba8ee95698c44a5780c7,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,C,11,True,케이블 크런치,0.65315753
+fitness_5abbdadba7f86f07e56f3296,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,C,6,True,로잉머신,0.9999726
+fitness_5b016eb2925d93a8ec820e76,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,A,6,True,로잉머신,0.9998117
+fitness_5b201684b97a5fc7d2367ce3,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,D,8,True,바벨 런지,0.9998776
+fitness_5b23edb709837f7de789d0c2,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,C,8,True,바벨 런지,0.9989672
+fitness_5b74f4ab096dafdc56e17277,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,E,1,True,니푸쉬업,0.9999999
+fitness_5bacd3d1ce846419c79f9bd1,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,E,5,True,랫풀 다운,0.9999956
+fitness_5bcab42554aba5228b57a321,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,E,4,True,라잉 레그 레이즈,0.8620138
+fitness_5c856a7a0dcdb8acc1e85d2e,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,C,1,True,니푸쉬업,0.99890924
+fitness_5cce50cd57fe9333723ba2c6,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,E,5,True,랫풀 다운,0.9999949
+fitness_5cfbac604c46c442a168bae2,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,E,1,True,니푸쉬업,0.99999154
+fitness_5d004d8eb79d18dc21ba0712,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,B,1,True,니푸쉬업,0.99929047
+fitness_5d539fb0ba73aa091e3dfd7a,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,E,7,True,바벨 데드리프트,0.9791901
+fitness_5d832d5c0a7f006cf3aba5d1,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,A,2,True,덤벨 벤트오버 로우,0.9563905
+fitness_5d8919297d73ea44612bd367,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,B,10,True,바이시클 크런치,0.99354964
+fitness_5e272365af6527812234388a,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,B,8,True,바벨 런지,0.996391
+fitness_5e740332654d019cdbf8e966,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,D,2,True,덤벨 벤트오버 로우,0.9999614
+fitness_5ea56f3fcda2e984c6185a6b,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,E,7,True,바벨 데드리프트,0.9913073
+fitness_5eb0579db79abc4d6c488202,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,B,7,False,바벨 데드리프트,0.994128
+fitness_5ec7071a2692c9beb6d1ae2e,1,니푸쉬업,Z62,clip_10813678011748551bc13238,C,1,True,니푸쉬업,0.99988866
+fitness_5f20b94de02b8ea08f96dade,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,E,10,True,바이시클 크런치,0.99651766
+fitness_5f38a9945bdf1bc60c145ff6,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,C,4,True,라잉 레그 레이즈,0.9856514
+fitness_5f38fccb86c03c6513bea21b,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,E,6,True,로잉머신,0.99986804
+fitness_5f81e24da8772a2007bb6e4e,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,A,7,False,바벨 데드리프트,0.7411993
+fitness_5f9ebcdef00ef90de62850f2,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,D,2,True,덤벨 벤트오버 로우,0.999941
+fitness_604212daf57ada8f6d43f604,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,C,6,True,로잉머신,0.9998647
+fitness_60564871e78106dd8d4875c7,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,A,1,True,니푸쉬업,0.9999248
+fitness_607205c44c853ad614a91ca8,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,E,8,True,바벨 런지,0.9999889
+fitness_611618d199a9f5963eda1105,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,A,2,True,덤벨 벤트오버 로우,0.48618963
+fitness_611f822d0be7c2e812f75ede,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,E,4,True,라잉 레그 레이즈,0.7817319
+fitness_61225cada05fd05495a65a74,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,D,3,True,딥스,0.9994814
+fitness_614218303fc3ea87f0d5a475,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,E,4,False,라잉 레그 레이즈,0.6386102
+fitness_61612cde115f553f1d7b9a1e,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,D,4,True,라잉 레그 레이즈,0.9983729
+fitness_6197ea32676696be54725b6c,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,E,7,True,바벨 데드리프트,0.99706763
+fitness_61af4065acc3759ad1d0a969,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,C,3,True,딥스,0.99977106
+fitness_61c752c6411bacd6521ada2c,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,A,1,True,니푸쉬업,0.99997723
+fitness_61ebed72d0319c2b4fe3ec17,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,E,4,True,라잉 레그 레이즈,0.99321884
+fitness_6246d4ec4bd6e5bc4892cbaf,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,C,8,True,바벨 런지,0.99989283
+fitness_625c4e862c01f34225322da9,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,D,5,True,랫풀 다운,0.99986184
+fitness_625e54510de0895093bfc664,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,A,6,True,로잉머신,0.9997665
+fitness_628be5184da5e2e24fc62bcd,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,E,5,True,랫풀 다운,0.9999949
+fitness_62a7bddbbec94019f43264f7,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,C,8,True,바벨 런지,0.9991442
+fitness_630946607b1cbf4381f41bcb,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,C,2,True,덤벨 벤트오버 로우,0.9957703
+fitness_63b9d6d916f22cefc9bb3d28,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,A,0,True,Y - Exercise,0.9990006
+fitness_63eff7ece29dad595119d91d,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,C,3,True,딥스,0.99936706
+fitness_6407328a65f0c735f06809fd,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,B,1,True,니푸쉬업,0.9974769
+fitness_640a18a070d8c302820e9142,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,C,3,True,딥스,0.99983096
+fitness_641d67a0d27e4d7d2f95ca25,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,B,10,False,바이시클 크런치,0.82228297
+fitness_6474b73a8e2b3f7ec965f8f0,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,A,4,True,라잉 레그 레이즈,0.96875507
+fitness_64811cedb55a3f613eb0f30a,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,E,1,True,니푸쉬업,0.99998844
+fitness_64bae85931f62aeda5c46a08,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,E,11,True,케이블 크런치,0.9726491
+fitness_6536eb1fba06cc72b8e6c1a4,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,E,8,True,바벨 런지,0.999608
+fitness_6558fec74aa32fe145a26fa0,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,C,2,True,덤벨 벤트오버 로우,0.7932531
+fitness_661facdf2fc3cb3de7fbb869,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,B,1,True,니푸쉬업,0.9997501
+fitness_6641cb902e8577e0e5464e35,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,B,2,False,덤벨 벤트오버 로우,0.9949768
+fitness_6668e54e809936458dc7506b,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,D,4,True,라잉 레그 레이즈,0.9966947
+fitness_6683df606e447cfcaac8b5d0,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,D,7,True,바벨 데드리프트,0.9999529
+fitness_66b0be1507ee4069ed2325a3,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,E,1,True,니푸쉬업,0.9985019
+fitness_66e11cfdd922adebf979e1b5,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,C,10,True,바이시클 크런치,0.9904171
+fitness_66ebf68d9722fb960d9c4d22,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,C,7,False,바벨 데드리프트,0.99997735
+fitness_6702227cc90e4ff230c314c7,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,A,10,False,바이시클 크런치,0.66349316
+fitness_673ee6e7a86bb0e0dba08cfa,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,C,6,True,로잉머신,0.99997485
+fitness_6746e7053892b6602771ad6c,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,A,1,True,니푸쉬업,0.99988556
+fitness_675674468251b17265b393ab,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,D,6,True,로잉머신,0.9998708
+fitness_67603b907db6de7433516f67,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,D,5,True,랫풀 다운,0.99997115
+fitness_676493d380494b7cf4aecb85,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,E,6,True,로잉머신,0.999946
+fitness_67659119668680ab1cf7824a,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,C,9,True,바벨 로우,0.9431607
+fitness_677f5d754399e3ae62fd1eee,0,Y - Exercise,Z62,clip_3f9afa805d5e80cbcf922aa6,C,0,True,Y - Exercise,0.99923694
+fitness_67868b7a5a679a8a54138da1,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,C,4,True,라잉 레그 레이즈,0.9889115
+fitness_678ce4db64b3b5f6d87fe04c,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,A,7,True,바벨 데드리프트,0.99929404
+fitness_67c85627432cc13d526b497a,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,B,3,True,딥스,0.99982625
+fitness_67dac7048aa392d7f06d84ac,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,E,11,True,케이블 크런치,0.99961346
+fitness_67eb4a90e8c4f43b533e1e98,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,A,4,True,라잉 레그 레이즈,0.6366331
+fitness_6829a84775088a785196fe2d,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,B,2,True,덤벨 벤트오버 로우,0.9875629
+fitness_693c1c7dc94d23ea2d2c292c,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,B,6,True,로잉머신,0.9999957
+fitness_694c666beb4600c07f3d1245,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,B,2,True,덤벨 벤트오버 로우,0.9957818
+fitness_69621eded157d6b8fe075ba7,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,A,8,True,바벨 런지,0.9998604
+fitness_69bfdbf1a5aa9fb682ef02b6,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,B,7,True,바벨 데드리프트,0.9946985
+fitness_69e632655e51b72e97ba5984,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,E,1,True,니푸쉬업,0.99999154
+fitness_6a10503133934e5d5db7f390,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,D,3,True,딥스,0.99968135
+fitness_6a40537d4102c12735a012fb,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,E,11,True,케이블 크런치,0.98797345
+fitness_6abde6953f7b739533703c09,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,B,3,True,딥스,0.9998374
+fitness_6adc02ea1f88addab9782285,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,A,5,True,랫풀 다운,0.9993407
+fitness_6b025f3190a6c8ca3542a24a,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,E,10,True,바이시클 크런치,0.98676133
+fitness_6b0333c56fa25706da53191f,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,C,2,True,덤벨 벤트오버 로우,0.999972
+fitness_6b0c47bd61813d41135f7339,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,E,10,True,바이시클 크런치,0.9892067
+fitness_6b1e98522284f9bdba6d986f,0,Y - Exercise,Z62,clip_3f9afa805d5e80cbcf922aa6,A,0,True,Y - Exercise,0.9991406
+fitness_6b80a6b386ccd8f45a2928a3,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,D,11,True,케이블 크런치,0.84875965
+fitness_6b847a6e47e88109a9cdab26,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,A,6,True,로잉머신,0.9993793
+fitness_6bc54519026f39ba819b3b83,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,B,6,True,로잉머신,0.99994373
+fitness_6bff5305c94ecd8592031816,2,덤벨 벤트오버 로우,Z23,clip_555e5ac29dd4e1061996ac0f,D,2,True,덤벨 벤트오버 로우,0.99993443
+fitness_6c58176f06b2de6f63e49f82,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,A,11,True,케이블 크런치,0.99212986
+fitness_6c624404aac03f4fa8689d68,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,A,2,True,덤벨 벤트오버 로우,0.99686986
+fitness_6c66ba771e292a67f26afc35,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,D,8,True,바벨 런지,0.9998191
+fitness_6c7afa1e875862b94b0e7922,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,D,1,True,니푸쉬업,0.9999403
+fitness_6c8e1d9bb19171066a8f32de,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,A,6,True,로잉머신,0.99969316
+fitness_6ca56c17b33be1dfe44df48e,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,E,0,True,Y - Exercise,0.99292386
+fitness_6cbdd37ac98b637a7af009b5,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,A,3,True,딥스,0.9987437
+fitness_6d343486201cca14966daed3,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,B,8,True,바벨 런지,0.9999087
+fitness_6d7900b9db6ca6b9194053ae,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,E,5,True,랫풀 다운,0.99998736
+fitness_6d8939d132d463891fd348ae,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,B,8,True,바벨 런지,0.9999291
+fitness_6da4ff3e9d8ff751e093a37f,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,D,8,True,바벨 런지,0.99986434
+fitness_6df8fb2c05921544a77bab75,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,D,11,True,케이블 크런치,0.9978898
+fitness_6e4eb8b03734bb3c2a5fc6cd,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,B,8,True,바벨 런지,0.9999876
+fitness_6e5c347aeb0f036369969cbe,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,A,4,True,라잉 레그 레이즈,0.88623875
+fitness_6e684a6267ab08a02d1a2f10,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,C,8,True,바벨 런지,0.9833957
+fitness_6e69b902d5ae3fa30849c8c5,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,E,6,True,로잉머신,0.9999634
+fitness_6ec9e5afd138c0f7a5d373b1,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,A,4,True,라잉 레그 레이즈,0.52566403
+fitness_6ee878600c17376968291c8a,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,E,1,True,니푸쉬업,0.99998343
+fitness_6f1811f412278ac07e6301d0,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,D,6,True,로잉머신,0.999926
+fitness_6fc17d903a6dfafc214c4dcc,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,E,5,True,랫풀 다운,0.9999981
+fitness_6fcb3c466941d8955f23459a,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,A,6,True,로잉머신,0.99996483
+fitness_6fd8c7a83eb8e27b4942fdfb,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,B,7,False,바벨 데드리프트,0.9762581
+fitness_703278fa1b8bba415b118990,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,B,2,True,덤벨 벤트오버 로우,0.99913245
+fitness_70386bd7bc269c90acee37a5,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,B,1,True,니푸쉬업,0.9997863
+fitness_707b1dd00a6604428653a372,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,E,1,True,니푸쉬업,0.9997583
+fitness_709f8d93b13cf5b6496aff1a,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,C,7,True,바벨 데드리프트,0.9998754
+fitness_70ac02f7aab6bed1e4dd6bfe,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,D,10,True,바이시클 크런치,0.9964641
+fitness_70b135c717691dca1bf73679,9,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,C,9,True,바벨 로우,0.75888026
+fitness_70b140e2e89bf0f9066358ba,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,E,0,True,Y - Exercise,0.99378234
+fitness_70c1462e8fa0fcc0f85e7942,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,E,7,False,바벨 데드리프트,0.6046796
+fitness_70c5ab64a7983da5e25d08ed,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,C,4,True,라잉 레그 레이즈,0.9956707
+fitness_70e7f4452e3f042e986d0977,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,E,5,True,랫풀 다운,0.99999726
+fitness_70ee2690e569553244aa0bed,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,A,8,True,바벨 런지,0.9994802
+fitness_712a683293877c7dceb5bbe3,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,B,8,True,바벨 런지,0.8226495
+fitness_71404730d2e18cb32cdd301a,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,A,0,True,Y - Exercise,0.99969435
+fitness_718ba5e0f220cea3cb8108ef,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,C,5,True,랫풀 다운,0.99995315
+fitness_7193f0dbfd16749849fca4e4,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,E,4,True,라잉 레그 레이즈,0.9042554
+fitness_7195fb0034d47648757e4198,2,덤벨 벤트오버 로우,Z23,clip_239585909d701160243c16bd,B,2,True,덤벨 벤트오버 로우,0.999987
+fitness_71a05de0ce1b0739f4e56aa4,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,A,3,True,딥스,0.999803
+fitness_71bf25569898dacb75455601,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,D,3,True,딥스,0.99989295
+fitness_71ee774bd5d45ff96a02852b,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,C,6,True,로잉머신,0.9999614
+fitness_71fd3298bbce1621f0d76b22,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,A,7,True,바벨 데드리프트,0.96872777
+fitness_724360fb553346d5a365081a,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,D,4,True,라잉 레그 레이즈,0.75020075
+fitness_72d33b96e9893a31245f439d,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,B,10,True,바이시클 크런치,0.98682714
+fitness_732b5a7bf6d37412704bc4cc,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,D,8,True,바벨 런지,0.99997985
+fitness_7385f524da4a51b53f93068a,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,D,7,True,바벨 데드리프트,0.8363457
+fitness_73c00eb0fe9e07ade5758b3a,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,C,8,True,바벨 런지,0.9997657
+fitness_73c09c482ba7a398fb3d7279,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,C,4,True,라잉 레그 레이즈,0.99718106
+fitness_73e3fc900a8ddf46ed267366,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,A,2,True,덤벨 벤트오버 로우,0.97675234
+fitness_744eb43914ad68372b06d1f7,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,E,6,True,로잉머신,0.99901843
+fitness_74563485cfc7e4b778562d48,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,A,8,True,바벨 런지,0.95827687
+fitness_748de6df04fa600171fd6c6d,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,D,5,True,랫풀 다운,0.9999881
+fitness_74a4a9d567116777de93f9fa,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,A,8,True,바벨 런지,0.99955386
+fitness_74bffdd64b2ec34f17b04f68,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,C,2,True,덤벨 벤트오버 로우,0.97114426
+fitness_74c4ff08b7b59cf0489c45e0,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,B,5,True,랫풀 다운,0.9997334
+fitness_74e90968c82dbb352363a5ad,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,C,0,True,Y - Exercise,0.99983644
+fitness_75426ddeabe07bd372c79900,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,B,6,True,로잉머신,0.99990463
+fitness_7555dc863f9b1f89583a84de,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,A,1,True,니푸쉬업,0.9999914
+fitness_756e16a2875ed798f7ee3487,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,C,6,True,로잉머신,0.9997758
+fitness_757e072c691aa3831e4f49ed,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,C,7,True,바벨 데드리프트,0.9967873
+fitness_75ac46691debd0dfccc3de26,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,B,10,True,바이시클 크런치,0.99933726
+fitness_75fd6114b694f3631c03e4ca,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,D,5,True,랫풀 다운,0.9999726
+fitness_763e73371ff5b5d0900260f8,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,E,11,True,케이블 크런치,0.9990833
+fitness_763f94bc5938d60bc2e0cb82,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,E,4,True,라잉 레그 레이즈,0.5612642
+fitness_76877e326b1c6c5d88354c6a,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,C,7,True,바벨 데드리프트,0.99941504
+fitness_76d5bf4feda03dc211b05b41,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,C,2,True,덤벨 벤트오버 로우,0.99966896
+fitness_774b248742786d9a8f0a1432,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,E,4,True,라잉 레그 레이즈,0.8967478
+fitness_7751fd3ebd03112cb5ca7d07,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,C,0,True,Y - Exercise,0.99598855
+fitness_778cfd797f86603e6cf9ee15,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,D,7,False,바벨 데드리프트,0.99988973
+fitness_77b753126c4fa506f704ef32,2,덤벨 벤트오버 로우,Z23,clip_48fdbfa0c838c923657cde54,D,2,True,덤벨 벤트오버 로우,0.995368
+fitness_77b961b0485c1705c4534d5d,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,E,5,True,랫풀 다운,0.9999958
+fitness_77f91cbd92e8305f17af595e,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,E,9,True,바벨 로우,0.51835036
+fitness_7803810354f96adbef27cd49,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,C,10,True,바이시클 크런치,0.9960979
+fitness_78762c3ee6d75ebd1e7d951b,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,B,10,True,바이시클 크런치,0.937562
+fitness_7895a740a6823ce7fb04e2f4,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,B,8,True,바벨 런지,0.99992824
+fitness_789c2b1fa69a1611eae1ac21,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,E,7,True,바벨 데드리프트,0.75201255
+fitness_78aae1be2c34282b0f0d78de,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,A,7,False,바벨 데드리프트,0.9073469
+fitness_78cb5aadf4a309088436e4e6,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,E,8,True,바벨 런지,0.9933745
+fitness_78fd14d37abc69613c813e41,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,E,3,True,딥스,0.9989359
+fitness_790cf7251cf0c9552f49729b,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,D,7,False,바벨 데드리프트,0.99983597
+fitness_793d8c8da2722964fd7786ae,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,E,2,True,덤벨 벤트오버 로우,0.9868167
+fitness_7966e063d01245eec7d15979,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,A,8,True,바벨 런지,0.9992085
+fitness_7982a5763a902c0589bb4e24,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,E,6,True,로잉머신,0.9999429
+fitness_79b511c47c16e713171f8015,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,B,6,True,로잉머신,0.9999939
+fitness_79e4b5a873f8ac4488f1dff2,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,A,0,True,Y - Exercise,0.9938106
+fitness_7a08236c48a7328e64d943e7,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,D,7,True,바벨 데드리프트,0.9868465
+fitness_7a2a6ff32f3af41ed1e7d420,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,C,2,True,덤벨 벤트오버 로우,0.9993315
+fitness_7a7eb1f2d77265cf78eab474,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,B,1,True,니푸쉬업,0.99850684
+fitness_7ab32ccaed4e06debf742a6b,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,B,3,True,딥스,0.99963355
+fitness_7add697983ae802c88dfa214,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,D,0,True,Y - Exercise,0.8288665
+fitness_7adf6b13f5da8413e6d316b4,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,D,6,True,로잉머신,0.9999287
+fitness_7b1426e81954f89a73220038,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,E,3,True,딥스,0.9996866
+fitness_7b1de34f795ef7011cf91071,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,E,2,True,덤벨 벤트오버 로우,0.51675093
+fitness_7ba84e05a7cef58d2a6d53b9,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,E,1,True,니푸쉬업,0.9999975
+fitness_7bbcdb2c96fb41d91aac2f6e,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,E,1,True,니푸쉬업,0.9970714
+fitness_7bd06f920b8c8de5315221d4,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,A,7,False,바벨 데드리프트,0.862039
+fitness_7c46182ac72ffd89a7ba398e,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,E,2,True,덤벨 벤트오버 로우,0.92912203
+fitness_7c766061c891687ba5b3a600,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,D,3,True,딥스,0.9983479
+fitness_7c7b713c44cc04d3f569ac33,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,C,2,True,덤벨 벤트오버 로우,0.99772877
+fitness_7c7f83b75b28ef10c847f602,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,E,6,True,로잉머신,0.999316
+fitness_7dd3eaba3afdb672e2a5cc5e,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,C,6,True,로잉머신,0.999985
+fitness_7dd769be15c90c6b9f3d45ca,2,덤벨 벤트오버 로우,Z23,clip_555e5ac29dd4e1061996ac0f,E,2,True,덤벨 벤트오버 로우,0.9692947
+fitness_7e166a431220c84e54a39d46,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,B,11,True,케이블 크런치,0.9394529
+fitness_7e9ecef518821e0335b3cc58,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,A,7,True,바벨 데드리프트,0.99928373
+fitness_7ea7faa31ac0472cf97aa74d,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,C,2,True,덤벨 벤트오버 로우,0.9999571
+fitness_7eb061c0f50f9fa5eb5e2be4,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,E,6,True,로잉머신,0.9997359
+fitness_7f215aac2b0656f6f7fafb76,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,D,7,True,바벨 데드리프트,0.9975936
+fitness_7f8d55e2495cebc7678b9ecf,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,A,10,True,바이시클 크런치,0.9993807
+fitness_7f94ff9a873838b7a3102ed7,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,E,7,False,바벨 데드리프트,0.53311926
+fitness_7fa223b1b8907238b22fc9d1,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,A,5,True,랫풀 다운,0.9995053
+fitness_7fb409cbbc44e78dda23dcb4,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,A,5,True,랫풀 다운,0.99988556
+fitness_80366a0d6848ac43f032dc54,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,C,5,True,랫풀 다운,0.99967897
+fitness_804a2363fa62100d47df81e4,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,B,7,True,바벨 데드리프트,0.99697566
+fitness_805ef2253d7b6236b9ac9e9f,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,E,8,True,바벨 런지,0.9995852
+fitness_806052b600713a685a9eda4b,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,E,11,True,케이블 크런치,0.71183646
+fitness_80712571473ba0e7593539ed,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,B,1,True,니푸쉬업,0.9985851
+fitness_808f660b5fbc7cf945012a93,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,B,5,True,랫풀 다운,0.9998233
+fitness_8095e17ab585c381a41f8f92,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,C,3,True,딥스,0.9992447
+fitness_80c305501f18ebdd649799d3,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,B,9,True,바벨 로우,0.792184
+fitness_8117517ae470c04126d22e84,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,A,2,True,덤벨 벤트오버 로우,0.9295794
+fitness_813aa334fca349a2dd294cbe,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,C,6,True,로잉머신,0.99992764
+fitness_813ceccb89749d5b1d073deb,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,B,8,True,바벨 런지,0.9999217
+fitness_813ec4de2b9e2fd1f2099a49,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,A,10,True,바이시클 크런치,0.99976677
+fitness_8186d6fc34f58d0d04e72f4c,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,C,9,True,바벨 로우,0.7443293
+fitness_8199aaeaa1986cfb4be3834d,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,E,3,True,딥스,0.9985171
+fitness_81de8fa00a79efb8648652f7,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,E,3,True,딥스,0.9973015
+fitness_81e8ccc5737b48c58772b4d9,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,C,5,True,랫풀 다운,0.9999181
+fitness_82487ffa6930e1f73bb73f5c,1,니푸쉬업,Z62,clip_10813678011748551bc13238,C,1,True,니푸쉬업,0.9998795
+fitness_829adfc45947f4c667eaf64a,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,B,6,True,로잉머신,0.9999882
+fitness_82f2f942e73798f6f2df26be,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,B,6,True,로잉머신,0.9999932
+fitness_82f614fad8ee10213cf9411d,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,A,10,True,바이시클 크런치,0.9997271
+fitness_8301c70094e01b80c2de2c9b,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,A,2,True,덤벨 벤트오버 로우,0.9823414
+fitness_83320248e9b3da09668ad628,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,B,8,True,바벨 런지,0.99643046
+fitness_8363ee925d54ed335cc7150a,1,니푸쉬업,Z62,clip_94147c21beeaf818e193dc81,E,1,True,니푸쉬업,0.99998164
+fitness_83965066ec3bf1436cd59863,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,A,7,True,바벨 데드리프트,0.97494644
+fitness_8397c8c6828620434155673a,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,B,7,True,바벨 데드리프트,0.59451437
+fitness_83d19792b0326531094b1507,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,D,1,True,니푸쉬업,0.9999994
+fitness_83dfd519c444f666179c155f,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,C,11,True,케이블 크런치,0.9335302
+fitness_83e40d3f323de880a11715e5,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,C,1,True,니푸쉬업,0.9999994
+fitness_83e63ff0068701dba68821ab,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,B,6,True,로잉머신,0.9999889
+fitness_83f396c011a0f77fe0bdb002,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,D,6,True,로잉머신,0.9998568
+fitness_83f3b159ec39ee14fd551af0,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,D,10,True,바이시클 크런치,0.98990273
+fitness_84675d56431c32b90c296d06,2,덤벨 벤트오버 로우,Z23,clip_239585909d701160243c16bd,D,2,True,덤벨 벤트오버 로우,0.9967618
+fitness_84b1b7ec73a01cd60370e350,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,A,11,True,케이블 크런치,0.9715153
+fitness_850e5aa0237377f715cc765d,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,B,1,True,니푸쉬업,0.99928707
+fitness_851095ab2b16955d0f404789,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,C,5,True,랫풀 다운,0.9952394
+fitness_858b26420e74157b96323890,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,C,5,True,랫풀 다운,0.99994004
+fitness_85d4cd439b771bc23f75d206,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,E,0,True,Y - Exercise,0.99356776
+fitness_860cbb0cf2e8f303adb66284,3,딥스,Z89,clip_46cc528e17019b4118056236,B,3,True,딥스,0.9995184
+fitness_862174aee3dec8943a8157aa,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,C,3,True,딥스,0.9992944
+fitness_862a5c2c1ca54594ee35937c,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,D,6,True,로잉머신,0.99950826
+fitness_862efa0cc7b1edbdf81dec0a,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,A,8,True,바벨 런지,0.9991441
+fitness_8645b8029b8821bb9c5a3153,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,B,8,True,바벨 런지,0.99991465
+fitness_866e20eb4b6f0a58743b770d,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,A,6,True,로잉머신,0.9998599
+fitness_86b4f52c13437ac535ce9144,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,B,6,True,로잉머신,0.9999918
+fitness_8712fd734ce038f1e8e4689c,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,D,3,True,딥스,0.999577
+fitness_872b876cd60a62386edb665b,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,A,3,True,딥스,0.99989283
+fitness_874982af46de05522442db6c,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,D,4,True,라잉 레그 레이즈,0.98749954
+fitness_875fbe80cb179e9c840c404b,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,A,5,True,랫풀 다운,0.9969728
+fitness_877feb4e8b12e98eb1068e23,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,C,11,True,케이블 크런치,0.98856187
+fitness_87950b0d45ff36496def66ae,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,C,6,True,로잉머신,0.999977
+fitness_8795e158a7e9955fb2b6bb51,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,C,2,True,덤벨 벤트오버 로우,0.99970263
+fitness_879d026f480a38ce5580318b,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,E,5,True,랫풀 다운,0.9999902
+fitness_87a6228bcc0ae8662b16c7ab,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,B,0,True,Y - Exercise,0.9994635
+fitness_87a7e1cc1c6390189028fc6c,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,E,10,False,바이시클 크런치,0.9270766
+fitness_87af713c17298418b82593fc,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,B,9,True,바벨 로우,0.9790404
+fitness_87e943ef89e7c9df8ba82732,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,A,8,True,바벨 런지,0.99943036
+fitness_87fba4ff361d885e4ce1ca0c,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,D,7,True,바벨 데드리프트,0.9888581
+fitness_885e4502b0af2b8456dd399f,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,E,6,True,로잉머신,0.9999074
+fitness_888a13766455d99765242d64,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,C,7,False,바벨 데드리프트,0.99838245
+fitness_88d38cdab54dba970f34b8b2,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,E,2,True,덤벨 벤트오버 로우,0.99671835
+fitness_88d8d24761c18c1934da1b49,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,A,10,False,바이시클 크런치,0.8340197
+fitness_8925277e58f3340101aa6d40,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,D,4,True,라잉 레그 레이즈,0.99447745
+fitness_8953f9f8f0e0ae284c6d227f,1,니푸쉬업,Z62,clip_10813678011748551bc13238,A,1,True,니푸쉬업,0.9999682
+fitness_8a31b334c31924cdec0b56d0,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,C,4,True,라잉 레그 레이즈,0.99253863
+fitness_8a31c9a5839ab6c66f6343d7,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,C,7,True,바벨 데드리프트,0.99985147
+fitness_8a4b433350dec0220543be7d,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,A,10,True,바이시클 크런치,0.99991894
+fitness_8a4b81899ae52ba241b52366,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,B,2,True,덤벨 벤트오버 로우,0.9999151
+fitness_8a5a9fb117849871fae3ef7a,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,A,2,True,덤벨 벤트오버 로우,0.98639464
+fitness_8aab76e6921661ba4fa2962e,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,D,7,True,바벨 데드리프트,0.9999747
+fitness_8aca51d2c13ee956218bf0fb,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,A,5,True,랫풀 다운,0.9975266
+fitness_8aea2e5bf07c1edffc2aace1,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,D,9,True,바벨 로우,0.8778687
+fitness_8afc0368f079ec729d70b41d,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,C,8,True,바벨 런지,0.9973573
+fitness_8b0550afe3c0a35162d37df2,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,A,7,True,바벨 데드리프트,0.923802
+fitness_8b09b730e40180d292120e41,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,B,4,True,라잉 레그 레이즈,0.993961
+fitness_8b4c4f3ae0e2b6010d4755fd,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,A,1,True,니푸쉬업,0.9997696
+fitness_8b71df57539b90aacad66073,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,A,5,True,랫풀 다운,0.99952316
+fitness_8b77a5dd0d5239c61e88e22a,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,C,6,True,로잉머신,0.99974626
+fitness_8ba104978e2839ecedd68551,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,B,8,True,바벨 런지,0.9998399
+fitness_8bffc30098b5316c67334c43,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,B,11,True,케이블 크런치,0.9802157
+fitness_8c3672b94403f93b3a420723,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,A,1,True,니푸쉬업,0.99999917
+fitness_8c7df4d7c2ca432e071e1b72,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,B,7,False,바벨 데드리프트,0.9953576
+fitness_8cab5d404a4f8cf1a85dc60e,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,B,5,True,랫풀 다운,0.9995609
+fitness_8cac07023f1efb997197af70,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,C,7,True,바벨 데드리프트,0.9951055
+fitness_8ce0fbfd8db46451479f8146,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,B,6,True,로잉머신,0.99998844
+fitness_8d0edf60cb9daa2ace5987fc,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,C,7,False,바벨 데드리프트,0.9995881
+fitness_8d1ee21dbee5d07165bc5b1c,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,C,11,True,케이블 크런치,0.9451113
+fitness_8d5dcb056f4e748b8db86a39,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,B,11,True,케이블 크런치,0.9963167
+fitness_8d7c34c242a2ad9e882ae0d6,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,C,3,True,딥스,0.9991504
+fitness_8dbcf83f7f9bb71c1481bfbe,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,D,5,True,랫풀 다운,0.99998236
+fitness_8dc3997143bd3742140c461a,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,E,2,True,덤벨 벤트오버 로우,0.9903964
+fitness_8e03ba06f9d89f27b01949d4,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,E,3,True,딥스,0.9989857
+fitness_8e08972fcf334696d60a8900,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,B,11,True,케이블 크런치,0.99697196
+fitness_8e337a1f2c655f3cb1822e8f,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,B,4,True,라잉 레그 레이즈,0.88293505
+fitness_8e343536de6dfc783e05b08f,7,바벨 데드리프트,Z23,clip_092d3eb72ec1ba77f1b6ca9b,E,7,True,바벨 데드리프트,0.99861515
+fitness_8e62fefb4d87b35e54d3ceb9,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,E,3,True,딥스,0.75355417
+fitness_8ea41dfbaffb828a87cccfbc,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,D,1,True,니푸쉬업,0.9984421
+fitness_8eb89d812d266bee70489007,2,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,D,2,True,덤벨 벤트오버 로우,0.9994777
+fitness_8ebb47314588bce2aac11892,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,D,6,True,로잉머신,0.9998499
+fitness_8ec2624414b8194609267822,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,C,2,True,덤벨 벤트오버 로우,0.9972276
+fitness_8f03c05fa4e44d3abbe4e744,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,C,4,True,라잉 레그 레이즈,0.9877715
+fitness_8f25bdf985bc472fadeb3299,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,A,5,True,랫풀 다운,0.9996799
+fitness_8f46dd4c51afb74095c780cd,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,A,8,True,바벨 런지,0.9638307
+fitness_8f881b0396edd2043b635d15,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,C,4,True,라잉 레그 레이즈,0.97586536
+fitness_8fbb5a6d81d60cb88af84933,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,A,6,True,로잉머신,0.99985826
+fitness_8fef91e03c5f710e2530872f,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,A,9,True,바벨 로우,0.9215094
+fitness_8ff09548263b94ade43cda5f,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,C,7,True,바벨 데드리프트,0.9997695
+fitness_901e203847fd063253727170,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,C,6,True,로잉머신,0.99970007
+fitness_90296ad486e3c992daf0ec53,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,A,0,True,Y - Exercise,0.9954782
+fitness_90a7f6476538dc79b29df58a,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,D,5,True,랫풀 다운,0.99996233
+fitness_90b295056a69d33f61035720,6,로잉머신,Z89,clip_25dff3f6a9a571d413390dda,E,6,True,로잉머신,0.99994266
+fitness_90e37de3b39edb0ac0b774fe,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,D,11,True,케이블 크런치,0.99682486
+fitness_913d879114c9a62b354d2820,6,로잉머신,Z89,clip_147cb54367edc54e11823711,A,6,True,로잉머신,0.99997234
+fitness_9154b7e48be99371a25ea120,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,B,6,True,로잉머신,0.99998736
+fitness_923364b20031a509ef796169,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,C,2,True,덤벨 벤트오버 로우,0.9641136
+fitness_923d4c624a8c9671defb2369,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,C,8,True,바벨 런지,0.99994886
+fitness_92ebc3895dc951a8d66f9054,2,덤벨 벤트오버 로우,Z23,clip_48fdbfa0c838c923657cde54,B,2,True,덤벨 벤트오버 로우,0.9997081
+fitness_930791791ad761f10ba90467,6,로잉머신,Z89,clip_147cb54367edc54e11823711,C,6,True,로잉머신,0.9999696
+fitness_93117784ff956c65fc214162,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,B,3,True,딥스,0.9996879
+fitness_93276bb523222cb07bad9f22,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,A,8,True,바벨 런지,0.9994247
+fitness_9375954d6cd78462f625b81f,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,D,4,True,라잉 레그 레이즈,0.91486984
+fitness_937ab964ffe5ba8352509daa,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,E,5,True,랫풀 다운,0.9999951
+fitness_93a09bbd0fac8540992a8815,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,C,1,True,니푸쉬업,0.9995753
+fitness_93bd1f380f98715521d9ff76,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,C,2,True,덤벨 벤트오버 로우,0.99980325
+fitness_93d62f2ad1d6c130ba58e166,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,D,7,True,바벨 데드리프트,0.9994203
+fitness_93dfbfdb1d6ce5a615afd2fe,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,B,0,True,Y - Exercise,0.9971288
+fitness_93f11aad6f8b71ba6ffe1835,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,C,5,True,랫풀 다운,0.99986887
+fitness_9401daeddf056e64831495f2,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,E,7,True,바벨 데드리프트,0.9078727
+fitness_94ecc29f3151a37c490191ab,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,A,3,True,딥스,0.9999143
+fitness_94fbc4dd2e86bbaa263ea893,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,E,7,False,바벨 데드리프트,0.99293715
+fitness_9525b5f1d06816feb7ff54b3,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,E,10,True,바이시클 크런치,0.98941284
+fitness_952abf9c889087a5ac7c1367,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,B,7,True,바벨 데드리프트,0.94705105
+fitness_954d83e6ce06e56369fe20c5,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,A,7,True,바벨 데드리프트,0.9139477
+fitness_959a7e73f047bd0713480347,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,D,6,True,로잉머신,0.99999464
+fitness_963fd1424a2d32a5e76faae2,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,D,1,True,니푸쉬업,0.99990714
+fitness_96516d3c41d3f2393edbedd0,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,D,10,True,바이시클 크런치,0.9962017
+fitness_96dc18844739e372164cb011,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,B,2,True,덤벨 벤트오버 로우,0.99986625
+fitness_96f8952755f0347c32b2592b,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,A,6,True,로잉머신,0.9999492
+fitness_9723596676cec6ab31e6fb2c,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,B,10,False,바이시클 크런치,0.6788578
+fitness_973bbb1b351fdcaaf88dcb92,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,D,1,True,니푸쉬업,0.9994986
+fitness_9751ee47fd7fa9ecfa5b5858,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,E,2,True,덤벨 벤트오버 로우,0.99720436
+fitness_977bb23c64f7ef08dd62503b,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,B,6,True,로잉머신,0.99994826
+fitness_97bffc1bebdb045c69ed0a7d,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,D,1,True,니푸쉬업,0.9994085
+fitness_97cd05cc72838ebca2b1ac58,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,D,8,True,바벨 런지,0.999923
+fitness_97d024ec844ebb9fececf38c,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,C,1,True,니푸쉬업,0.99972755
+fitness_9884878fb441b76ee0ed4be2,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,B,10,True,바이시클 크런치,0.997479
+fitness_989afd2966a0bbb1d6f6521c,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,D,8,True,바벨 런지,0.999912
+fitness_98b5f794e22ba5ecacf309ba,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,E,7,True,바벨 데드리프트,0.99733233
+fitness_992cf486801bd58b5aa9adba,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,A,3,True,딥스,0.99964774
+fitness_9969b566c28e0c3f1a35ba25,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,E,10,False,바이시클 크런치,0.7359528
+fitness_9994c34980fd5a7eb35db92d,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,B,1,True,니푸쉬업,0.9982521
+fitness_99c0084423b3c901b29d3f90,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,C,3,True,딥스,0.99923503
+fitness_99f401b397c249bcbce41e32,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,D,8,False,바벨 런지,0.57180244
+fitness_9a06de744d933d43989ce387,6,로잉머신,Z89,clip_70047610a4772942d20d04e2,D,6,True,로잉머신,0.99996614
+fitness_9a158eba6466f25652940465,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,A,8,True,바벨 런지,0.9997261
+fitness_9a47f168b872f36aa904f529,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,D,8,True,바벨 런지,0.99985576
+fitness_9a6c4fa9b699edb5dee46967,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,C,5,True,랫풀 다운,0.9999143
+fitness_9aa70aa22687a34dc2d681a3,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,B,1,True,니푸쉬업,0.9978549
+fitness_9ab7b1bf01943153f1a02351,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,C,4,True,라잉 레그 레이즈,0.99278176
+fitness_9ae688344052516b3baff7d5,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,C,10,False,바이시클 크런치,0.84513426
+fitness_9b06f56e7a1055ca036fccb9,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,D,10,True,바이시클 크런치,0.88262224
+fitness_9b1c1fc7ad4dad6b4337f15a,2,덤벨 벤트오버 로우,Z23,clip_48fdbfa0c838c923657cde54,E,2,True,덤벨 벤트오버 로우,0.9572413
+fitness_9b32f71ba52518117755ca0f,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,D,4,True,라잉 레그 레이즈,0.8416681
+fitness_9b3e142bab1b8f6fe8b10218,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,A,5,True,랫풀 다운,0.9976082
+fitness_9b4117268683565caf94485d,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,C,2,True,덤벨 벤트오버 로우,0.9891802
+fitness_9b8b51f953dd69bbfdd06f43,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,E,3,True,딥스,0.99995553
+fitness_9bc7f384e2a1b1ad9106459a,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,D,6,True,로잉머신,0.9998863
+fitness_9bd45f7d005e0a7e0293242a,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,B,8,True,바벨 런지,0.9999275
+fitness_9c0a876f67f3507f1f76b2c5,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,C,2,True,덤벨 벤트오버 로우,0.773218
+fitness_9c9eddbd7caae9403c23d9b4,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,C,10,True,바이시클 크런치,0.97646743
+fitness_9ce3d79f30cd072ae0cc5831,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,B,8,True,바벨 런지,0.999946
+fitness_9ce884d3f82f447156edd1c7,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,E,2,True,덤벨 벤트오버 로우,0.96172184
+fitness_9d1379963ebe89390d8a6d34,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,A,2,True,덤벨 벤트오버 로우,0.9379681
+fitness_9d284a32527ff927a6a6404c,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,A,10,False,바이시클 크런치,0.5794715
+fitness_9d41600cdebecff73d7aacdb,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,E,1,True,니푸쉬업,0.99998295
+fitness_9dc0bf321c0dddd4fc18e2b3,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,C,7,False,바벨 데드리프트,0.99574727
+fitness_9e07e9843b4274cbb123b19d,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,B,3,True,딥스,0.9999738
+fitness_9e1ccfef3b36463cf3ee040c,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,C,5,True,랫풀 다운,0.99992263
+fitness_9e494a2fc576109e6abde9b9,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,C,4,True,라잉 레그 레이즈,0.9952285
+fitness_9eb6994dad12f4d36e370044,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,A,4,True,라잉 레그 레이즈,0.9020539
+fitness_9f0446af81e700b15b719443,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,E,5,True,랫풀 다운,0.999998
+fitness_9f34de492ac74fb1a234ab70,6,로잉머신,Z89,clip_600f216c314caedb61334121,A,6,True,로잉머신,0.99991965
+fitness_9f8fd51ea4838d803713e786,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,B,7,False,바벨 데드리프트,0.65105265
+fitness_9fb500b24ca694054283357d,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,A,8,True,바벨 런지,0.9998209
+fitness_9fee9bba3df4c80b6cfd6c4f,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,A,0,True,Y - Exercise,0.6183874
+fitness_a0742b5a0175e45219e3abab,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,E,3,True,딥스,0.9991486
+fitness_a07ba3a97eb1c14032648973,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,E,2,True,덤벨 벤트오버 로우,0.9255539
+fitness_a08c81e482965247e41b323d,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,E,7,True,바벨 데드리프트,0.89286625
+fitness_a0c02528613ad556b47bb09b,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,B,5,True,랫풀 다운,0.9980889
+fitness_a0e050f4929a086e820ba6ba,9,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,E,9,True,바벨 로우,0.9496303
+fitness_a148edc685326ecf6e7694e7,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,A,5,True,랫풀 다운,0.9994809
+fitness_a16e553fe09d3fc137dea4f0,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,A,3,True,딥스,0.99983263
+fitness_a17cbbf37081e62f44414b65,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,B,8,True,바벨 런지,0.98025656
+fitness_a1a8f8ec450848b3ba95279c,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,C,7,True,바벨 데드리프트,0.99977833
+fitness_a1aed4dd879066eb719fb533,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,D,8,True,바벨 런지,0.99991894
+fitness_a1fdc73d6faf7c281df75dbc,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,A,11,True,케이블 크런치,0.9846732
+fitness_a295832d159ccf166500277e,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,E,5,True,랫풀 다운,0.99998605
+fitness_a2b8886e78a18629a495c6a4,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,B,4,True,라잉 레그 레이즈,0.99030006
+fitness_a2d7484b42bdf060f61bc194,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,C,5,True,랫풀 다운,0.9973775
+fitness_a3328fff8d17a9cd075eb1d2,7,바벨 데드리프트,Z23,clip_6fbf93532b8d36306745ac3d,E,7,True,바벨 데드리프트,0.9940534
+fitness_a33d5bbb49efa2fba40d593d,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,B,5,True,랫풀 다운,0.9993585
+fitness_a348712ed3a2791e72e03879,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,C,8,True,바벨 런지,0.99971265
+fitness_a351650ca5c0738148d31cba,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,D,3,True,딥스,0.99895155
+fitness_a3b3417fcf44aa3dec32e534,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,C,1,True,니푸쉬업,0.9986902
+fitness_a3f776799563f10a87b38bb7,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,A,5,True,랫풀 다운,0.99792504
+fitness_a40f818970db23543ed8ab08,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,D,7,True,바벨 데드리프트,0.997682
+fitness_a432f4b25d82d89f986ddb7d,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,D,4,True,라잉 레그 레이즈,0.9981754
+fitness_a48c4cdc405166c0380610bd,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,E,7,True,바벨 데드리프트,0.9986407
+fitness_a5089d98c786119fec51e56c,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,D,0,True,Y - Exercise,0.9960055
+fitness_a54685937a18f06afeb832b6,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,C,5,True,랫풀 다운,0.9982268
+fitness_a559bab7ff7596f2c4aae9f2,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,B,5,True,랫풀 다운,0.9997304
+fitness_a5762c82a99200a59baac0df,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,B,6,True,로잉머신,0.999974
+fitness_a5de312a57e295b59a8f4728,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,C,8,True,바벨 런지,0.99754757
+fitness_a61bb25bcfc099ab935397df,7,바벨 데드리프트,Z23,clip_6386649849c96fd05a9304a5,B,7,True,바벨 데드리프트,0.9796045
+fitness_a634f0d4e8bc65b77845d5a0,4,라잉 레그 레이즈,Z62,clip_737f15782219e7db1dec9abf,D,4,True,라잉 레그 레이즈,0.9952369
+fitness_a65a74e3bdf7f874edabab96,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,E,7,True,바벨 데드리프트,0.9977502
+fitness_a66facd2e4eff80dab0d2243,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,C,0,True,Y - Exercise,0.9988538
+fitness_a6cebc3d89f6bc2efc174792,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,A,0,True,Y - Exercise,0.8666569
+fitness_a73857eb9d741c1012f8aefe,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,C,3,True,딥스,0.9998241
+fitness_a7493a355ab73381613949a5,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,D,7,True,바벨 데드리프트,0.997633
+fitness_a780ada9875b5b63060243a7,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,A,6,True,로잉머신,0.9999479
+fitness_a7ecca3d4ee677f1f3af6987,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,D,1,True,니푸쉬업,0.99969864
+fitness_a7fa27acbe39251a5d0ca0ab,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,B,11,True,케이블 크런치,0.99827826
+fitness_a8502d2d26be3df4645fef32,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,A,6,True,로잉머신,0.99998677
+fitness_a85446eb82d6318030b7ebb8,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,A,7,True,바벨 데드리프트,0.9988519
+fitness_a8900a2e23446b82dc6f7f77,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,D,11,True,케이블 크런치,0.9797934
+fitness_a8a72bf842c7e108ec039e62,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,B,1,True,니푸쉬업,0.9996057
+fitness_a8b36f80ef563baf404e9b9a,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,B,7,True,바벨 데드리프트,0.9829258
+fitness_a8e20c22ab8fea6354f187d0,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,D,5,True,랫풀 다운,0.9999175
+fitness_a9051abd3fd5f0049363e13d,3,딥스,Z89,clip_46cc528e17019b4118056236,D,3,True,딥스,0.99939096
+fitness_a929a6da6e1cffdd033631f0,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,D,10,True,바이시클 크런치,0.9980349
+fitness_a93fc81c2f729081c575e8f6,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,E,2,True,덤벨 벤트오버 로우,0.95836586
+fitness_a940dac300049f2b8591c5d4,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,B,7,True,바벨 데드리프트,0.9968442
+fitness_a9480c8976d4fcfd28f935e6,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,C,11,True,케이블 크런치,0.9159265
+fitness_a96e11a1e8e414aa3266d38f,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,A,1,True,니푸쉬업,0.99988675
+fitness_a9869e5271965e28f0796097,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,C,4,True,라잉 레그 레이즈,0.98800486
+fitness_a9b88784a7fcc6bd8f030cda,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,B,1,True,니푸쉬업,0.99998546
+fitness_a9ccb64d4934d13c50cb2040,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,D,6,True,로잉머신,0.9999515
+fitness_a9fdac5e1d2a85ecbe0ee6c3,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,E,1,True,니푸쉬업,0.999992
+fitness_aa17c411f1117cd129e672a8,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,C,8,True,바벨 런지,0.9787046
+fitness_aa4f7d6269a7b472517e4c7c,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,B,0,True,Y - Exercise,0.9952779
+fitness_aa6b978d793a27216edc6d00,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,A,6,True,로잉머신,0.99996126
+fitness_aa7f858045fab039e004488d,6,로잉머신,Z89,clip_e3b83b46dd3513a6a408c249,B,6,True,로잉머신,0.99987566
+fitness_aaaf0271f68043ed24a7ac5d,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,B,4,True,라잉 레그 레이즈,0.91593647
+fitness_aab3a0e087a5736f3a2ee334,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,D,7,True,바벨 데드리프트,0.99057746
+fitness_aab546a0d0c4a9b2c7309bc1,8,바벨 런지,Z23,clip_567be38c44be458a84d1bc65,D,8,True,바벨 런지,0.9999137
+fitness_ab01f461e4712a74e72b9583,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,B,4,True,라잉 레그 레이즈,0.9524809
+fitness_ab05e3771d17b3c002ede978,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,D,10,True,바이시클 크런치,0.9942326
+fitness_ab31010731223d6e4ea75827,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,E,8,True,바벨 런지,0.99952924
+fitness_abff050c0db7773751cf0eff,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,E,4,True,라잉 레그 레이즈,0.99432963
+fitness_ac01895f7f043e367361aea0,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,A,8,True,바벨 런지,0.99985087
+fitness_ac40a322a2cc4d313b4d2c90,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,C,6,True,로잉머신,0.9999802
+fitness_ac723c39700bc5738c6cccee,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,C,10,True,바이시클 크런치,0.96368444
+fitness_aca48d9a584c8248912d9021,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,C,5,True,랫풀 다운,0.99972767
+fitness_acc9d6ef5b02671e798e4292,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,C,1,True,니푸쉬업,0.9994548
+fitness_acf1dbc7bc00b3a10cc1a1b1,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,E,10,True,바이시클 크런치,0.9990891
+fitness_ad94dd7f75c51a28066f1e49,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,D,8,True,바벨 런지,0.9999405
+fitness_ada0b417532f93948eeee7c3,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,E,9,True,바벨 로우,0.73841137
+fitness_ae1dec45b1f396bea37ad8dd,5,랫풀 다운,Z89,clip_f72083294733d3e6ab0b3bae,A,11,False,케이블 크런치,0.85315704
+fitness_ae5b77a428b603b9d9ff6175,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,E,3,True,딥스,0.9994754
+fitness_aeb6b39e8113b8b3a6682560,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,A,4,True,라잉 레그 레이즈,0.8973279
+fitness_af53de1c65f6dc326d3b979f,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,D,3,True,딥스,0.99956065
+fitness_af5d400a9f3e0a8b2b4646c5,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,E,5,True,랫풀 다운,0.9999653
+fitness_b030f547a952112fd5893d8d,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,B,1,True,니푸쉬업,0.99999976
+fitness_b0320631e1da8c736781b9af,9,바벨 로우,Z23,clip_f299bba2dca84ba63710b60d,D,7,False,바벨 데드리프트,0.9783879
+fitness_b0712b0a192aa67d7535de33,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,C,3,True,딥스,0.9996082
+fitness_b0c8e772012657a6f5586734,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,E,2,True,덤벨 벤트오버 로우,0.5978207
+fitness_b0dc5cc1d97e79b37360aa51,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,B,1,True,니푸쉬업,0.99999976
+fitness_b1e8127afe264cee9eb90f3f,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,B,5,True,랫풀 다운,0.99900514
+fitness_b1fe8819c1e4c8e9ab3784e1,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,B,8,True,바벨 런지,0.99975544
+fitness_b227c6621a3af4627698fb22,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,E,8,True,바벨 런지,0.9999424
+fitness_b24c7f1d222736d35673ba29,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,A,6,True,로잉머신,0.9995158
+fitness_b2619366161c7eecc91a4dc1,7,바벨 데드리프트,Z23,clip_092d3eb72ec1ba77f1b6ca9b,A,7,True,바벨 데드리프트,0.9666899
+fitness_b2a5b5c1c2e0eff4f3d821a9,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,A,8,True,바벨 런지,0.9996407
+fitness_b2b2b0bab12def84f9ca71e4,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,C,6,True,로잉머신,0.9999144
+fitness_b2f9d15ba27534b3e0fcae16,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,D,1,True,니푸쉬업,0.99879336
+fitness_b30be142afd370a5d9206fd3,1,니푸쉬업,Z62,clip_843cc2d61f049e9faea0d592,E,1,True,니푸쉬업,1.0
+fitness_b3860f1ca21eb1d03df112b9,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,D,2,True,덤벨 벤트오버 로우,0.9998777
+fitness_b39ffec1c92bb27c3b438204,2,덤벨 벤트오버 로우,Z23,clip_239585909d701160243c16bd,C,2,True,덤벨 벤트오버 로우,0.99997425
+fitness_b3d032b2ded6a8b5d0e70779,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,A,10,True,바이시클 크런치,0.96946084
+fitness_b3e22e779af85858c9c454e8,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,B,10,True,바이시클 크런치,0.9993674
+fitness_b3f0791dfa7638708dd5ddf4,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,A,11,True,케이블 크런치,0.965434
+fitness_b3ff6e608258c4b0d51f7a73,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,B,6,True,로잉머신,0.99998355
+fitness_b40e25ebd51e15f585ca4497,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,A,7,True,바벨 데드리프트,0.9054644
+fitness_b41bf3701909980ede3a97eb,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,A,8,True,바벨 런지,0.85325944
+fitness_b46b02ff89620b26279b6e9a,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,A,5,True,랫풀 다운,0.9997409
+fitness_b48d944c9afba0fc2bfcaed6,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,B,10,True,바이시클 크런치,0.9948014
+fitness_b4b402f70d0f76acd2bad98a,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,B,4,True,라잉 레그 레이즈,0.99789125
+fitness_b50eec6a8fc9bb562f4c6f8b,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,D,7,True,바벨 데드리프트,0.99979407
+fitness_b5c80570e858d64d5ccaef14,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,B,11,True,케이블 크런치,0.99513996
+fitness_b64943bdc2275a146101a8ec,1,니푸쉬업,Z62,clip_5cc27f420fb8bd672faed515,D,1,True,니푸쉬업,0.9995005
+fitness_b670fda3c02ea2c4474495f6,8,바벨 런지,Z23,clip_07deeb33410b79289bb4965b,D,8,True,바벨 런지,0.99962676
+fitness_b6d823dbbc144fa644f8ff19,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,D,4,True,라잉 레그 레이즈,0.91715884
+fitness_b70d47dc811fe678c541d387,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,C,1,True,니푸쉬업,0.9995577
+fitness_b711cf5ef10d202df5231cb8,4,라잉 레그 레이즈,Z62,clip_35f2609317a412bd67c295fc,D,4,True,라잉 레그 레이즈,0.95700127
+fitness_b715f060ec3713bbeba71540,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,E,6,True,로잉머신,0.999928
+fitness_b75a35bb36b39fd593c60d6f,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,A,7,True,바벨 데드리프트,0.9904694
+fitness_b7d8a98bf4f52821985d2237,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,E,8,True,바벨 런지,0.99942195
+fitness_b7ffca9671a0feb72ff5512b,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,B,4,True,라잉 레그 레이즈,0.9241716
+fitness_b86982294698dcff8646e48e,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,A,11,True,케이블 크런치,0.99356043
+fitness_b8ad0c824729636456d97f6b,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,D,3,True,딥스,0.9997402
+fitness_b8dd371644751c8c64087bb8,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,E,6,True,로잉머신,0.9999095
+fitness_b8e7d6ab258316b6c1c5bf37,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,B,3,True,딥스,0.9998834
+fitness_b91627b54d6cdd289fb06f48,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,C,6,True,로잉머신,0.99964964
+fitness_b970f085c4875c264493e27e,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,C,3,True,딥스,0.9999006
+fitness_b9c8e3a2681da41617083e57,1,니푸쉬업,Z62,clip_10813678011748551bc13238,A,1,True,니푸쉬업,0.9999957
+fitness_b9d8b186b3403376f6513bc1,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,E,4,True,라잉 레그 레이즈,0.72554886
+fitness_b9d98b39aab7ec348efa5c8e,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,E,1,True,니푸쉬업,0.9999887
+fitness_b9e1c3081bc0c1fc548250bc,7,바벨 데드리프트,Z23,clip_aa3624400fe1c32789ef25b2,C,7,True,바벨 데드리프트,0.99994326
+fitness_b9edbc33273c1d908c798c6d,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,A,7,True,바벨 데드리프트,0.9758542
+fitness_ba5ee9baee30495604a10d4f,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,A,2,True,덤벨 벤트오버 로우,0.9941597
+fitness_baf4b405efd94cc8acfde053,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,B,1,True,니푸쉬업,0.99613416
+fitness_bb12790de6ce0f78154024ba,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,D,0,True,Y - Exercise,0.86930996
+fitness_bb28257853f7fd34a51738f4,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,A,3,True,딥스,0.9996661
+fitness_bb7449b09f89676ba8739d36,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,C,5,True,랫풀 다운,0.9993235
+fitness_bb7b84c3d600c57523675436,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,D,6,True,로잉머신,0.9995415
+fitness_bbb5993c9ff300590882a5c3,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,C,10,True,바이시클 크런치,0.9749165
+fitness_bbe40945d7209da174964750,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,C,5,True,랫풀 다운,0.9997968
+fitness_bbea7bed883b5e50f6ca58cb,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,B,5,True,랫풀 다운,0.99987245
+fitness_bc2898f10b3de6f736f8977e,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,B,8,True,바벨 런지,0.99570066
+fitness_bc2d8a884f9885761d85d3ed,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,D,1,True,니푸쉬업,0.9995995
+fitness_bc77e374385352a01340b06b,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,B,4,True,라잉 레그 레이즈,0.8787346
+fitness_bc9c1912b798b5920b0398d0,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,A,2,True,덤벨 벤트오버 로우,0.97115254
+fitness_bcc7f90fc6f9fdc6ed11ef13,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,C,3,True,딥스,0.9991297
+fitness_bda2a5fcba1c0de30c1712ec,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,E,1,True,니푸쉬업,0.99995136
+fitness_bde5ea06ddbd2c1114ff95e6,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,C,1,True,니푸쉬업,0.99872905
+fitness_be04ffcf25b807ee91d47040,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,A,8,True,바벨 런지,0.9956513
+fitness_be4f1d2f593b8eff15e469f8,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,C,1,True,니푸쉬업,0.9995882
+fitness_be528c8559cdba26f3c8fca9,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,D,6,True,로잉머신,0.9996731
+fitness_be7d9c2642ad881620018696,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,E,4,True,라잉 레그 레이즈,0.828072
+fitness_beb2240a4a824e557fe4e540,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,A,10,True,바이시클 크런치,0.99896467
+fitness_bedae3466d0187b32e6dda6a,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,A,5,True,랫풀 다운,0.9976962
+fitness_bef3532fe04fe0f3f93b3963,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,C,2,True,덤벨 벤트오버 로우,0.999764
+fitness_bf206c932b73742626042a6b,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,A,8,True,바벨 런지,0.99736124
+fitness_bf30e20317b32e68be6f3aa3,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,B,7,True,바벨 데드리프트,0.9990846
+fitness_bf7b697c27706e32494c640e,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,C,1,True,니푸쉬업,0.9999877
+fitness_bfccda2dc67f71c37b2c1a09,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,E,7,True,바벨 데드리프트,0.99447304
+fitness_bfdd8526c8984420abb2c9cf,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,E,1,True,니푸쉬업,0.9999945
+fitness_bfe65e5242e3835f906ad3f8,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,E,3,True,딥스,0.99257386
+fitness_c045809ba39dc5677629a6d9,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,A,10,True,바이시클 크런치,0.999877
+fitness_c04f69ad1c820ac1fa012240,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,B,10,True,바이시클 크런치,0.9919475
+fitness_c060c0e724c823ba5c363612,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,A,4,True,라잉 레그 레이즈,0.9354105
+fitness_c06479c254e42555075c315a,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,D,11,True,케이블 크런치,0.9926472
+fitness_c08c42075c7c3f0d273bf925,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,B,3,True,딥스,0.99994767
+fitness_c0985fb29d73094677be09f7,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,E,7,True,바벨 데드리프트,0.94585884
+fitness_c0b0d30d1a45bb2ac046cda3,3,딥스,Z89,clip_2dda7f0bb6e67f1c065f482c,A,3,True,딥스,0.99989307
+fitness_c0b4a3cb2d61acb1195f3773,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,D,8,True,바벨 런지,0.99994874
+fitness_c0c5baae0ba506ff8288d84f,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,C,0,True,Y - Exercise,0.99931633
+fitness_c0c749c1479c125184dafa76,2,덤벨 벤트오버 로우,Z23,clip_48fdbfa0c838c923657cde54,A,2,True,덤벨 벤트오버 로우,0.95553833
+fitness_c0d395a44073a957acd7115e,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,A,2,True,덤벨 벤트오버 로우,0.9708246
+fitness_c0da51a9fae1e29e16c36b54,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,B,7,True,바벨 데드리프트,0.9958074
+fitness_c0ed45e8254802245d7d45fd,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,C,5,True,랫풀 다운,0.9997998
+fitness_c10cf09b195881bb2a08ffc4,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,D,5,True,랫풀 다운,0.9999596
+fitness_c11f2fc66898d8f32450a573,7,바벨 데드리프트,Z23,clip_e9a007e1177c2889cba7e760,A,7,True,바벨 데드리프트,0.9743146
+fitness_c13c980390b4960646a57be5,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,C,8,True,바벨 런지,0.99992883
+fitness_c14b563de6c4f8f186254550,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,D,8,True,바벨 런지,0.99318933
+fitness_c1655761ec13e0ec7c7da4ff,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,A,9,True,바벨 로우,0.81323737
+fitness_c1a7bb1b51c7d1f5f64314a4,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,D,7,True,바벨 데드리프트,0.99973387
+fitness_c1a917eb130f4428c3237682,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,D,0,True,Y - Exercise,0.9478742
+fitness_c1c95661e50f799737a8c28d,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,C,7,True,바벨 데드리프트,0.9675597
+fitness_c224640a8ae14219b1610e5b,6,로잉머신,Z89,clip_58454a05411cb747f0cf8328,B,6,True,로잉머신,0.99998677
+fitness_c229e1442fc9214f418a622f,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,B,5,True,랫풀 다운,0.9991221
+fitness_c244370002c22caa7f110941,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,D,1,True,니푸쉬업,0.999587
+fitness_c248443b107483bb814280b1,9,바벨 로우,Z23,clip_a68ba561065e73815f704b33,E,9,True,바벨 로우,0.54599166
+fitness_c288cbefd359c0196a3f281c,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,E,9,True,바벨 로우,0.8613984
+fitness_c2e36346d8673ed829875749,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,A,7,False,바벨 데드리프트,0.80748653
+fitness_c2f2e523c817d961a7b567f2,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,B,11,True,케이블 크런치,0.997801
+fitness_c36da9a308ffdaebdc560286,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,A,7,True,바벨 데드리프트,0.9989254
+fitness_c3763e21b90fa14e042b743a,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,C,8,True,바벨 런지,0.9999391
+fitness_c39a2a3d039f3853e0546ca5,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,D,10,False,바이시클 크런치,0.8673049
+fitness_c407815feecf72e2e7433188,10,바이시클 크런치,Z62,clip_f3085e53ec79b81b6bb1c7c4,B,10,True,바이시클 크런치,0.9982942
+fitness_c4251e9450f1bfc9f9112115,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,D,10,True,바이시클 크런치,0.98300964
+fitness_c4278ce257e03c71b5387cbf,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,E,4,True,라잉 레그 레이즈,0.8603472
+fitness_c5260fee015646944f01bbcb,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,D,1,True,니푸쉬업,0.9991346
+fitness_c53c17cfde0a67738b12e317,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,C,3,True,딥스,0.99936944
+fitness_c53fd56e019bc43ca8df3bac,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,B,5,True,랫풀 다운,0.99877673
+fitness_c55d9d039ad3b88e616154e4,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,A,3,True,딥스,0.9995041
+fitness_c55fa072282ca1f5c03773dd,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,D,3,True,딥스,0.9996904
+fitness_c5756595d3313b157cae6873,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,D,8,True,바벨 런지,0.99989426
+fitness_c575dd152afb504118e61faf,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,B,3,True,딥스,0.99984384
+fitness_c5a1b67692d2de87ea5f405d,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,E,1,True,니푸쉬업,0.99966407
+fitness_c5e7eb81282b7594a442651a,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,C,4,True,라잉 레그 레이즈,0.9881108
+fitness_c5f988257b9156779a849f59,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,D,8,True,바벨 런지,0.9999547
+fitness_c61588ad626b0e6d16434946,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,E,7,True,바벨 데드리프트,0.97700727
+fitness_c61dd861119372f7de965b0f,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,B,2,True,덤벨 벤트오버 로우,0.99891484
+fitness_c620f06b573da6d62e2d3926,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,E,7,True,바벨 데드리프트,0.9997813
+fitness_c6257d1b5f75e6929eb29a64,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,E,2,False,덤벨 벤트오버 로우,0.8762989
+fitness_c660a91250b96291de73ef26,1,니푸쉬업,Z62,clip_9384b0fa4ef15f2cbd2eddf1,A,1,True,니푸쉬업,0.99997497
+fitness_c666ca45183e78c40ecc5dac,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,E,4,True,라잉 레그 레이즈,0.8583051
+fitness_c69be17a1d1c9a61bb3dcb40,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,B,1,True,니푸쉬업,0.99971443
+fitness_c6d6ac1e5132f5aba3f07143,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,D,2,True,덤벨 벤트오버 로우,0.99361247
+fitness_c6ea105f65c76c885d509491,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,D,3,True,딥스,0.8263873
+fitness_c6ff22f2eed77c394c234ca6,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,A,6,True,로잉머신,0.9999449
+fitness_c73d5f761086f7fadd5cb030,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,C,3,True,딥스,0.99848074
+fitness_c749ad5717b3d14f71e275a1,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,A,6,True,로잉머신,0.9997763
+fitness_c75ce07432813b927aed8a30,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,A,6,True,로잉머신,0.999757
+fitness_c7d2efbbe50ade317602d124,8,바벨 런지,Z23,clip_14bf61c12867b5e9db1f7e0d,E,8,True,바벨 런지,0.99984574
+fitness_c812a0f6a4685f1bf5769671,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,E,1,True,니푸쉬업,0.9999964
+fitness_c833684f2ae275033086acf6,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,A,2,True,덤벨 벤트오버 로우,0.99317944
+fitness_c843ae4c44144d8536cacb16,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,D,8,True,바벨 런지,0.99988747
+fitness_c8c3b97ad7a63e176ce3c21d,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,E,8,True,바벨 런지,0.99996793
+fitness_c8ef70ace2b17da6cb3a31b6,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,D,7,True,바벨 데드리프트,0.9905752
+fitness_c8fcf4f36c6bfb196212d832,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,E,1,True,니푸쉬업,0.9999857
+fitness_c981712e016a3b60956b42ad,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,E,8,True,바벨 런지,0.9995309
+fitness_c9df0c9515105e5bf81d7e6e,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,C,3,True,딥스,0.99980146
+fitness_c9f1ac8021512ddcf79f9a5a,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,B,1,True,니푸쉬업,0.99965274
+fitness_ca7ad887d2893807aad7523f,1,니푸쉬업,Z62,clip_41fd825a50a043c429a61d75,A,1,True,니푸쉬업,0.99995506
+fitness_ca989227155b962cd11523a3,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,B,11,True,케이블 크런치,0.9922725
+fitness_ca9965b2f406e8a83d49687c,1,니푸쉬업,Z62,clip_10813678011748551bc13238,D,1,True,니푸쉬업,0.9998578
+fitness_ca9dc20e7c72d0227198b0c9,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,A,7,True,바벨 데드리프트,0.8424134
+fitness_caa5a6a16f131d81a37d9af1,7,바벨 데드리프트,Z23,clip_092d3eb72ec1ba77f1b6ca9b,C,7,True,바벨 데드리프트,0.99978894
+fitness_cab39614ef38eda02a019fbb,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,C,2,True,덤벨 벤트오버 로우,0.99917465
+fitness_cb367d2220d5861ae5409c0a,2,덤벨 벤트오버 로우,Z23,clip_239585909d701160243c16bd,A,2,True,덤벨 벤트오버 로우,0.99538606
+fitness_cb45d52986dc13ae48d7c5dc,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,D,4,True,라잉 레그 레이즈,0.98285896
+fitness_cb70ad0cef6e6ba2e19344b8,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,D,8,True,바벨 런지,0.9999548
+fitness_cb79fe3a89bb47f3cbc6196b,4,라잉 레그 레이즈,Z62,clip_47f1b4ab547cc17638f5a24d,B,4,True,라잉 레그 레이즈,0.9988971
+fitness_cb8dc90df4cf84d59ff3ddc5,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,B,7,True,바벨 데드리프트,0.8113027
+fitness_cbb1ee6bd947abc09b7bcf1a,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,C,8,True,바벨 런지,0.9992213
+fitness_cbb9c459a58fcbb5c37eb72b,4,라잉 레그 레이즈,Z62,clip_2e2a1cf805e9d0384acfe069,E,4,True,라잉 레그 레이즈,0.90960485
+fitness_cbe7bdc6c344242815f82e23,9,바벨 로우,Z23,clip_c615a9ee9be9d3dae56b89f3,D,9,True,바벨 로우,0.62157863
+fitness_cc32dafc01cfb35b84819f79,2,덤벨 벤트오버 로우,Z23,clip_a829ea9caa54ee55075db86d,B,2,True,덤벨 벤트오버 로우,0.99999475
+fitness_cc3536c8f2d07ebfa848ca80,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,D,7,True,바벨 데드리프트,0.9845046
+fitness_cc5968f73fda413d91f03dcf,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,E,6,True,로잉머신,0.9999777
+fitness_cc5c266948ef53807a7f8f03,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,A,6,True,로잉머신,0.99981576
+fitness_cc854fb9a44c96e86b8a8807,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,D,8,True,바벨 런지,0.99999106
+fitness_cc92880d7534557730b3ceb0,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,D,1,True,니푸쉬업,0.9997923
+fitness_ccae6f3ac69f525d4d61b623,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,D,4,True,라잉 레그 레이즈,0.9862884
+fitness_ccc7be0a10408621d2c4d464,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,D,7,True,바벨 데드리프트,0.99948466
+fitness_cd18c2570f75cf942b4ead12,3,딥스,Z89,clip_46cc528e17019b4118056236,D,3,True,딥스,0.99829835
+fitness_cd43a3c1968a6b9ece952e73,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,C,3,True,딥스,0.99983203
+fitness_cd954d067d9a90a6d69d21e5,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,E,8,True,바벨 런지,0.99991
+fitness_cdd4f05e95db9072cc20b9af,0,Y - Exercise,Z62,clip_7fc0c4aae242bf7916f6a0a0,B,0,True,Y - Exercise,0.9961047
+fitness_ce0075ad8fdf292c59f5e443,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,C,7,True,바벨 데드리프트,0.99874383
+fitness_ce5a7ed74199162a1a576782,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,A,7,True,바벨 데드리프트,0.99912745
+fitness_ce6423d6f7220f59a1c8d431,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,E,7,True,바벨 데드리프트,0.97734934
+fitness_ce76ac67bc3d740dec8b5540,2,덤벨 벤트오버 로우,Z23,clip_7b9e9c7acfb6252b406e4f45,A,2,True,덤벨 벤트오버 로우,0.6844099
+fitness_ce8bfbebed75dd4b879adbc5,8,바벨 런지,Z23,clip_28dac7acbaef8f1b7c0a25f9,D,8,True,바벨 런지,0.99980956
+fitness_cee4e60dea32cfca574dc180,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,D,6,True,로잉머신,0.9977968
+fitness_cf78e831401c32ce7a1e71fa,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,B,7,True,바벨 데드리프트,0.9915175
+fitness_cfbbcab02b49e614a4cc85f3,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,E,11,True,케이블 크런치,0.99778533
+fitness_cfff5b5b7ecbe24b8e023dbe,7,바벨 데드리프트,Z23,clip_4cf9411f235aead88bf9c455,D,7,True,바벨 데드리프트,0.99960834
+fitness_d0325f3e097e298ce827ba70,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,D,1,True,니푸쉬업,0.999273
+fitness_d032b87daee936482df23683,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,A,2,True,덤벨 벤트오버 로우,0.99047536
+fitness_d063929623c45c089dc98e3e,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,B,2,True,덤벨 벤트오버 로우,0.9998845
+fitness_d0cfe64169a2073ce467ab04,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,B,1,True,니푸쉬업,0.98780906
+fitness_d0e2190e867bc56b1e0b0ab4,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,C,7,False,바벨 데드리프트,0.4360534
+fitness_d13c227d1122f75ecd8689b4,2,덤벨 벤트오버 로우,Z23,clip_555e5ac29dd4e1061996ac0f,B,2,True,덤벨 벤트오버 로우,0.99988186
+fitness_d155ce3b1ee274bb450659c9,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,C,11,True,케이블 크런치,0.98791015
+fitness_d15a0f7ed52c5bd9b7145808,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,B,6,True,로잉머신,0.9999896
+fitness_d16e3d943b38cb08bdfcc13f,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,C,3,True,딥스,0.99803764
+fitness_d1f10c49120010f0505e6161,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,B,5,True,랫풀 다운,0.9991259
+fitness_d20053fb68e059882e3b39f5,3,딥스,Z89,clip_4f0c663917338a0d456cc1f9,A,3,True,딥스,0.9999491
+fitness_d2259a1ef243097885551dac,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,C,5,True,랫풀 다운,0.9933702
+fitness_d22b27e0bc7e63479102b3f9,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,E,3,True,딥스,0.9993874
+fitness_d23022569bf9990f806b0937,4,라잉 레그 레이즈,Z62,clip_9be733368a7c8035f6e6262d,B,4,True,라잉 레그 레이즈,0.8707398
+fitness_d24f755e601b690b01252bee,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,D,3,True,딥스,0.9998779
+fitness_d2ce8ae3e42f4475c2fbb842,2,덤벨 벤트오버 로우,Z23,clip_a1e0c672b2f79db030535543,D,2,True,덤벨 벤트오버 로우,0.9965708
+fitness_d2d12f9ece15df190dd308c1,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,E,11,True,케이블 크런치,0.9972047
+fitness_d2d65879307a4886a05956bc,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,D,3,True,딥스,0.9996778
+fitness_d2fd29891bad82d4a483978a,3,딥스,Z89,clip_46cc528e17019b4118056236,E,3,True,딥스,0.9999622
+fitness_d30abec4757db801f69db8b7,2,덤벨 벤트오버 로우,Z23,clip_fe96dbe490a2d36d0d0890ea,C,2,True,덤벨 벤트오버 로우,0.9999354
+fitness_d3140f2533aa8709789a79ce,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,D,3,True,딥스,0.99986064
+fitness_d31f8d77238e428907c38b3a,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,E,1,True,니푸쉬업,0.99997747
+fitness_d32f77be4ce7fadfc199afca,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,C,11,True,케이블 크런치,0.9626521
+fitness_d3a9fa103cbc8949c750ab08,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,A,3,True,딥스,0.9998903
+fitness_d3acd24224b54b9e105b9a16,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,E,5,True,랫풀 다운,0.99996483
+fitness_d400d6eb9c7f8f58c2c27007,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,A,3,True,딥스,0.99985695
+fitness_d4429002cf08a73b1d3731ad,6,로잉머신,Z89,clip_3b2b8d81848f277874297ff3,B,6,True,로잉머신,0.9998946
+fitness_d44492c71512208561581821,8,바벨 런지,Z23,clip_1a8fada7ffe86696066bba39,C,8,True,바벨 런지,0.9936113
+fitness_d44d7a61f47e014a80fe88e1,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,B,6,True,로잉머신,0.9999964
+fitness_d44e8293f6cbedea585cbefd,8,바벨 런지,Z23,clip_17a83d6a96220177455ce64c,B,8,True,바벨 런지,0.9999963
+fitness_d4791d9cf4eea69308b8416e,8,바벨 런지,Z23,clip_ebf4ac33a2f7eebd2c14cc09,C,8,True,바벨 런지,0.99751306
+fitness_d48369c15cdf22420fd775d9,5,랫풀 다운,Z89,clip_fc80b3a99495460ea0e0fff5,D,5,True,랫풀 다운,0.99998605
+fitness_d4cafc5559b0707523bf8d51,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,E,8,True,바벨 런지,0.99981385
+fitness_d592560e4a04da8509467d9e,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,E,5,True,랫풀 다운,0.9999927
+fitness_d5b60c35a60b3294921fbb49,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,C,2,True,덤벨 벤트오버 로우,0.9996593
+fitness_d5ba5d18701ce3c00f176505,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,C,6,True,로잉머신,0.99997973
+fitness_d5ef2e15bab9c277351f9815,1,니푸쉬업,Z62,clip_3556b5be03a322b6ef9c8734,E,1,True,니푸쉬업,0.99995756
+fitness_d5f21c923cfc5f1df6e4e350,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,B,7,True,바벨 데드리프트,0.95836204
+fitness_d5fb98d85b44d398ec580247,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,E,2,True,덤벨 벤트오버 로우,0.99441373
+fitness_d5fe0ae8f6d1ccd8a07859f0,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,D,8,True,바벨 런지,0.9941912
+fitness_d6380a1032bfe6fd2c46c126,2,덤벨 벤트오버 로우,Z23,clip_48fdbfa0c838c923657cde54,E,2,True,덤벨 벤트오버 로우,0.979323
+fitness_d6637dfa97dc9e07ed84ac57,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,B,4,True,라잉 레그 레이즈,0.9912847
+fitness_d6901885924dcecef6b80c7f,5,랫풀 다운,Z89,clip_8f2ca04e0baead7451be0ede,D,5,True,랫풀 다운,0.99994767
+fitness_d69df1d2f6bfafec5c416174,5,랫풀 다운,Z89,clip_9a3ab266c5fd3bfe320253ee,E,5,True,랫풀 다운,0.9999969
+fitness_d6a564155d30a7ce22970f69,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,B,10,True,바이시클 크런치,0.93704504
+fitness_d6a760f9b31c14114327c944,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,A,1,True,니푸쉬업,0.9999895
+fitness_d6bbd0105353e3da3c28ee70,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,A,5,True,랫풀 다운,0.99827886
+fitness_d6e60a72094df9ab9e77de73,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,E,3,True,딥스,0.9999726
+fitness_d6f1fa640f2c7e55a5bed623,7,바벨 데드리프트,Z23,clip_8261e57e7e69132a1ce973ea,C,7,True,바벨 데드리프트,0.8990754
+fitness_d79612c579eb555c35d77926,8,바벨 런지,Z23,clip_7e64bf635aae3254ae0921b5,B,8,True,바벨 런지,0.9999194
+fitness_d7ee64a9f385ce2b5b2b1a40,2,덤벨 벤트오버 로우,Z23,clip_f2e446b54f69d2bcea6c61a4,C,2,True,덤벨 벤트오버 로우,0.9999043
+fitness_d808ae749e087ca0d4cef28c,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,E,7,True,바벨 데드리프트,0.9960056
+fitness_d83cef6be642ef7fad338480,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,E,4,False,라잉 레그 레이즈,0.52935284
+fitness_d847f7ceac50b8bbde5e37f9,3,딥스,Z89,clip_5e58687a3d41a8b884f4ab89,D,3,True,딥스,0.99965024
+fitness_d85ba279c31518ee2043c280,1,니푸쉬업,Z62,clip_88759c958bef4c287a5131fe,C,1,True,니푸쉬업,0.99880314
+fitness_d8c6f5433d220c3a18b4bcc8,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,D,3,True,딥스,0.99900335
+fitness_d9007f1b00822892770e6d4b,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,E,3,True,딥스,0.99948287
+fitness_d91df288715bc43bac4458da,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,D,5,True,랫풀 다운,0.9996774
+fitness_d92d7de50421991f4e08ae78,9,바벨 로우,Z23,clip_3fd2f60950a427762dd07cec,C,9,True,바벨 로우,0.85777307
+fitness_d92e64c2e686360931bbdf94,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,C,7,True,바벨 데드리프트,0.99912757
+fitness_d969ab505b3a410aceedfcdb,5,랫풀 다운,Z89,clip_7983e1f874285f1db74793c2,C,5,True,랫풀 다운,0.99884903
+fitness_d9febcd14dec82f0540a51cc,10,바이시클 크런치,Z62,clip_d21b496c102aea42522384c9,C,10,True,바이시클 크런치,0.9919121
+fitness_da0de641398ba2ddc62abd0b,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,C,6,True,로잉머신,0.9999038
+fitness_da3696b7efe91392bc49927c,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,D,11,True,케이블 크런치,0.9993193
+fitness_da9ce820fa5f263efa17a0d5,5,랫풀 다운,Z89,clip_87d0a718c63585ff2729177f,E,5,True,랫풀 다운,0.999997
+fitness_dae706d63f0b7782109d760c,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,A,3,True,딥스,0.99957997
+fitness_db128482418bf50652123283,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,A,3,True,딥스,0.99955195
+fitness_db19a3d0d0107930b16837c4,6,로잉머신,Z89,clip_147cb54367edc54e11823711,A,6,True,로잉머신,0.9991505
+fitness_db19b8243d64ce74715be1a3,2,덤벨 벤트오버 로우,Z23,clip_555e5ac29dd4e1061996ac0f,C,2,True,덤벨 벤트오버 로우,0.9998704
+fitness_db37f4f64646619084fdcc42,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,D,0,True,Y - Exercise,0.9852728
+fitness_db45abdfafb34683b2b3b8c8,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,A,7,True,바벨 데드리프트,0.940516
+fitness_db51260250d1ca6e3d869990,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,B,8,True,바벨 런지,0.9997696
+fitness_dbd172bbca9dde6be56bc857,1,니푸쉬업,Z62,clip_e8386080b5c97818b43653d5,A,1,True,니푸쉬업,0.9993925
+fitness_dc180da0b0b0f47b8f699168,2,덤벨 벤트오버 로우,Z23,clip_777bd689029a93cbf61e22f4,A,2,True,덤벨 벤트오버 로우,0.9823287
+fitness_dc490def7b114e3988222816,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,E,8,True,바벨 런지,0.99907047
+fitness_dc61b370b4de1ec102bed365,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,D,7,True,바벨 데드리프트,0.99945015
+fitness_dc6d78503413d7f621faefbd,6,로잉머신,Z89,clip_a34275e8cb7822656c85789e,A,6,True,로잉머신,0.9999329
+fitness_dc8fbf16300309b5bf3499a5,8,바벨 런지,Z23,clip_8e5c220bc6ab072551a5c310,B,8,True,바벨 런지,0.9999962
+fitness_dc9dfde2b6fa37be56d62950,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,D,2,True,덤벨 벤트오버 로우,0.98904604
+fitness_dd139f75161889d180da2062,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,C,5,True,랫풀 다운,0.99976856
+fitness_dd4013e82d4377eb8bba7b38,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,B,2,True,덤벨 벤트오버 로우,0.99663454
+fitness_dd64dc7eb64348e4e9a7efb0,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,D,6,True,로잉머신,0.99998546
+fitness_dd78f7c906e9660decd6e6d1,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,E,7,True,바벨 데드리프트,0.99535614
+fitness_dd80ea6a4aacb17d288c9065,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,D,2,True,덤벨 벤트오버 로우,0.99860746
+fitness_dde27f02813a3d75c8713315,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,D,1,True,니푸쉬업,0.999979
+fitness_de18139bc6afed7c6245d5da,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,B,9,False,바벨 로우,0.58155376
+fitness_de1d6a58bb5d4c6f89295b39,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,A,4,True,라잉 레그 레이즈,0.79198086
+fitness_de2e238da9aaa7d8bb00a738,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,E,7,True,바벨 데드리프트,0.9316037
+fitness_de4a2e53ab87fc50a513a057,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,A,6,True,로잉머신,0.99960726
+fitness_ded39b0946eef14cd35c3d53,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,D,1,True,니푸쉬업,0.99985814
+fitness_deee04584c2e4c356fe939af,9,바벨 로우,Z23,clip_4061b3ebaf156dab5a2f41f0,A,9,True,바벨 로우,0.92808574
+fitness_def0d18a83e77fb9b1c8c729,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,D,2,True,덤벨 벤트오버 로우,0.9988589
+fitness_df0980d7498f2910b95c0950,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,A,2,False,덤벨 벤트오버 로우,0.90632737
+fitness_df864a0c9877d7c5b845a570,1,니푸쉬업,Z62,clip_ca1d9a9352fd9466178f8a68,E,1,True,니푸쉬업,0.9999989
+fitness_df8a1c97ff1f99a3947ffc95,11,케이블 크런치,Z89,clip_906f5362ea94362f322a9ab1,C,11,True,케이블 크런치,0.909834
+fitness_df95fbbb1957382ba93c9111,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,A,8,True,바벨 런지,0.99997795
+fitness_df9c46c27991cb855571ae19,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,A,7,True,바벨 데드리프트,0.99725276
+fitness_dfcd35ab5d32414f57b39dc6,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,D,5,True,랫풀 다운,0.99993277
+fitness_dfe0fd827ec6d82ea9a4651e,6,로잉머신,Z89,clip_273b88c7c1b6533c5d293c40,B,6,True,로잉머신,0.99999857
+fitness_dfedef607d0341fe9b6e8626,4,라잉 레그 레이즈,Z62,clip_8f8a1b3809b9f78a1ec1206d,D,4,True,라잉 레그 레이즈,0.8317147
+fitness_dfef74b21ee36d3f55df0107,5,랫풀 다운,Z89,clip_5b9eb70d618fddd7ad46a257,B,5,True,랫풀 다운,0.9999105
+fitness_dff282a21e8b5890361bb68a,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,D,5,True,랫풀 다운,0.9999759
+fitness_e0189eb8a352998ca6d08770,1,니푸쉬업,Z62,clip_0d12a88748516dc810363591,B,1,True,니푸쉬업,0.99726117
+fitness_e025a372ca7caa4851d4a830,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,C,10,True,바이시클 크런치,0.9921112
+fitness_e093b421870973a8b2b83638,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,A,7,True,바벨 데드리프트,0.9703012
+fitness_e0a04ab47d05653967c1132b,10,바이시클 크런치,Z62,clip_ad8f256848a39c5121de8c11,C,10,True,바이시클 크런치,0.65659314
+fitness_e0abfa42936356f194ac7cf7,5,랫풀 다운,Z89,clip_2f0a6da467b61e5886e6c0bc,D,5,True,랫풀 다운,0.99998355
+fitness_e0e6f6a708c02dce3963d2ed,7,바벨 데드리프트,Z23,clip_0b32373f4ff8e2269bd4c063,D,7,True,바벨 데드리프트,0.7986958
+fitness_e0f55b73f68bb229430d2174,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,B,7,False,바벨 데드리프트,0.9813669
+fitness_e165797e5e00ae8303fb763b,5,랫풀 다운,Z89,clip_dc8eed249ad7c8268c4ac23c,E,5,True,랫풀 다운,0.99998724
+fitness_e172a000355f758ba3357ba9,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,D,1,True,니푸쉬업,0.9997514
+fitness_e197265e4bf1d7f7b0326bed,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,C,3,True,딥스,0.9992939
+fitness_e1ce95b45d01abcc83f3bd1c,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,A,5,True,랫풀 다운,0.99970007
+fitness_e1dfbe1be5aad017ec065b8d,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,A,11,True,케이블 크런치,0.98765963
+fitness_e1f26ddcf9a26e6dc18ffc1c,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,A,11,True,케이블 크런치,0.9705108
+fitness_e260f61377752ea416c40269,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,D,2,True,덤벨 벤트오버 로우,0.99697053
+fitness_e2646a2c51d5c8bdfa1bbfd5,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,A,7,True,바벨 데드리프트,0.82299584
+fitness_e2cadb54fcd934a7f922ea74,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,E,2,True,덤벨 벤트오버 로우,0.9497523
+fitness_e307e1a0f32a1b6625dfa144,1,니푸쉬업,Z62,clip_dcf87d7b64c62c795daa959b,C,1,True,니푸쉬업,0.9996195
+fitness_e330f6296bd5bc0184953530,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,E,4,True,라잉 레그 레이즈,0.9917538
+fitness_e3b44f247e42373a17aaa72c,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,A,11,True,케이블 크런치,0.9694741
+fitness_e41035dea1cb86b75e6c2c59,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,A,3,True,딥스,0.998865
+fitness_e41af01358323489bd825770,2,덤벨 벤트오버 로우,Z23,clip_679030698e419499584709f1,D,2,True,덤벨 벤트오버 로우,0.9969349
+fitness_e431a0182ee62d12346fd749,6,로잉머신,Z89,clip_147cb54367edc54e11823711,E,6,True,로잉머신,0.99948394
+fitness_e45654e3a093f9df2fe5311d,1,니푸쉬업,Z62,clip_878ece4cb6c5e3cffe66e718,C,1,True,니푸쉬업,0.9996043
+fitness_e458a8eed2e2e66fc6bbdae4,2,덤벨 벤트오버 로우,Z23,clip_a78e0ae265939578af80f255,D,2,True,덤벨 벤트오버 로우,0.9987866
+fitness_e48b164d01e741636a108fdc,8,바벨 런지,Z23,clip_023d880b09d22e8b1bdb2936,E,8,True,바벨 런지,0.99988234
+fitness_e494fea092ffc592f0a338ab,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,E,4,True,라잉 레그 레이즈,0.678767
+fitness_e4e385fb2e830f391b99d108,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,A,7,True,바벨 데드리프트,0.7890259
+fitness_e524c63571c4b650c2318082,6,로잉머신,Z89,clip_600f216c314caedb61334121,C,6,True,로잉머신,0.9999701
+fitness_e53551416cafc165ae5def0d,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,A,3,True,딥스,0.9996426
+fitness_e562b4fbfa91815dc08d7d56,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,C,1,True,니푸쉬업,0.99974734
+fitness_e5803906cf75e94ad52df1ae,1,니푸쉬업,Z62,clip_442cdc2cef451ea6e64c24cf,E,1,True,니푸쉬업,0.99999905
+fitness_e580849824dd89addbaec000,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,D,4,True,라잉 레그 레이즈,0.9777591
+fitness_e58e154a343ffcd32906a7e6,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,A,8,True,바벨 런지,0.9997142
+fitness_e623ddd641b58a121cbcfe3d,2,덤벨 벤트오버 로우,Z23,clip_239585909d701160243c16bd,E,2,True,덤벨 벤트오버 로우,0.99613464
+fitness_e648b47dc02a78f37e811f26,4,라잉 레그 레이즈,Z62,clip_a3885a5e6cd30ddf7e146d8c,A,4,True,라잉 레그 레이즈,0.71580225
+fitness_e66f5742686d0e35c4f68451,9,바벨 로우,Z23,clip_5dc43a62e1908816cf30ffd2,B,7,False,바벨 데드리프트,0.33211198
+fitness_e68e17c4957540725da666c1,2,덤벨 벤트오버 로우,Z23,clip_3f32c03ca446e770f13123be,D,2,True,덤벨 벤트오버 로우,0.99298674
+fitness_e73a34d87d7317c7f183bb3a,3,딥스,Z89,clip_7367df4a2f4e380dbefa98f0,D,3,True,딥스,0.99960154
+fitness_e74650115b9d38fe80f6c785,2,덤벨 벤트오버 로우,Z23,clip_2867f6eb1ee201a9a7612882,B,2,True,덤벨 벤트오버 로우,0.99996877
+fitness_e7a27564ec6a1945f3bd6411,8,바벨 런지,Z23,clip_b982e031f60ae2dd8eea84a0,B,8,True,바벨 런지,0.9999858
+fitness_e7b1448327205be2f2f7e559,8,바벨 런지,Z23,clip_c9fc550999a06217609d0c96,A,8,True,바벨 런지,0.9998622
+fitness_e7f48c220eac9c79750f64a2,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,B,7,True,바벨 데드리프트,0.977701
+fitness_e808c21300345c3bc7cf467b,3,딥스,Z89,clip_77a99b518fd329d776d35cd8,A,3,True,딥스,0.9994512
+fitness_e82b4808f196164e494fdc86,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,E,10,True,바이시클 크런치,0.999265
+fitness_e886f86c2355b3f37b1fde29,6,로잉머신,Z89,clip_a4414a9e93ac1072e6093523,D,6,True,로잉머신,0.9999906
+fitness_e8d1a01659bad8035ecae304,5,랫풀 다운,Z89,clip_f4bf8b35438f7b6dd390f4d0,C,5,True,랫풀 다운,0.999869
+fitness_e8f7436e3c0f2e6e08eeb006,10,바이시클 크런치,Z62,clip_921f40ccbe64d89175065aaa,A,10,True,바이시클 크런치,0.99827933
+fitness_e96d1929fc059f0d852790a2,3,딥스,Z89,clip_8c3fef72aa7b6591a745aa28,B,3,True,딥스,0.9999589
+fitness_e9a02b73f004b5a574cc6cb9,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,D,6,True,로잉머신,0.99991584
+fitness_e9a2ac9e1474572dd2abd518,6,로잉머신,Z89,clip_147cb54367edc54e11823711,C,6,True,로잉머신,0.9999794
+fitness_e9c599857d444985ee5373b9,3,딥스,Z89,clip_46cc528e17019b4118056236,A,3,True,딥스,0.999899
+fitness_e9cc356e3a90a92682d0175f,8,바벨 런지,Z23,clip_7ad7b5ee6a92a856748ed8dc,D,8,True,바벨 런지,0.9999757
+fitness_eab4eb0b901b82095d3b1505,11,케이블 크런치,Z89,clip_7b3031cb443d373cd4390e74,C,11,True,케이블 크런치,0.9030259
+fitness_ead8a4f76c0337ac7ae929b8,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,B,5,True,랫풀 다운,0.99986315
+fitness_eafd7073178672606207a020,3,딥스,Z89,clip_f5516aa8e2b55f819aaea25b,E,3,True,딥스,0.99905354
+fitness_eb2575a2557aa0d42fa6694e,6,로잉머신,Z89,clip_600f216c314caedb61334121,C,6,True,로잉머신,0.9999292
+fitness_eb27f3f02311d37afd124359,7,바벨 데드리프트,Z23,clip_11be7faeb254200eafd5328b,C,7,True,바벨 데드리프트,0.9997429
+fitness_eb9c77e1365402f1f97df535,0,Y - Exercise,Z62,clip_711d0b289025b3db97e2d6cb,A,0,True,Y - Exercise,0.87278736
+fitness_eb9d25b373c6e3a5bb503d72,11,케이블 크런치,Z89,clip_5f8681a62305658c7f0c8327,D,11,True,케이블 크런치,0.9970114
+fitness_ebe0dd6d01673137bc8c967a,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,C,0,True,Y - Exercise,0.9997596
+fitness_ec628f2104911bd392e21506,6,로잉머신,Z89,clip_2c79c0c561b193807be31acb,E,6,True,로잉머신,0.99961615
+fitness_ec69fe73928a138747817f7a,4,라잉 레그 레이즈,Z62,clip_c18cd03e79d05f8187b156ed,E,4,True,라잉 레그 레이즈,0.8440793
+fitness_ec91407cdad4e9a2bf0c638a,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,D,3,True,딥스,0.99838936
+fitness_ecb911ffa150521d4c57113f,3,딥스,Z89,clip_6ffce42c35d796122ce6ed59,E,3,True,딥스,0.996055
+fitness_ecdb97e96d20bc9a9450bcf0,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,A,7,True,바벨 데드리프트,0.8609019
+fitness_ecf253b86b668d462d42caab,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,A,1,True,니푸쉬업,0.99999154
+fitness_ecf340cced9cd02eac1c4e9c,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,B,11,True,케이블 크런치,0.9966383
+fitness_ed46db9f5bb843df4c94699c,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,A,8,True,바벨 런지,0.9997805
+fitness_ed56f53670884056236635ce,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,C,1,True,니푸쉬업,0.99964666
+fitness_ed790c63f6124efa23b29269,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,B,6,True,로잉머신,0.99997807
+fitness_edacecd6b2da64d341dad91a,6,로잉머신,Z89,clip_e20f620bbe7a7cda96333254,C,6,True,로잉머신,0.99998665
+fitness_edb503cf682e139f0d7bb9ef,8,바벨 런지,Z23,clip_b7090c3f722f40c6a90331d0,E,8,True,바벨 런지,0.9999032
+fitness_edfd68018598ef49ce257361,4,라잉 레그 레이즈,Z62,clip_e06d48c056767516dc81ae74,A,10,False,바이시클 크런치,0.5792489
+fitness_ee2bb3d5043a931c56a26f72,4,라잉 레그 레이즈,Z62,clip_abddddbc20322e5e7808d203,E,4,True,라잉 레그 레이즈,0.923773
+fitness_ee44a9d7a01011b6787866a0,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,B,3,True,딥스,0.9999051
+fitness_ee7d88beecc444ad615e6e2d,11,케이블 크런치,Z89,clip_a03651183b307ce9f500d280,E,11,True,케이블 크런치,0.99172103
+fitness_ee88f4cac2a7000272ba9fe8,10,바이시클 크런치,Z62,clip_fde852ff38942c06244d6f93,C,10,True,바이시클 크런치,0.9536931
+fitness_ee90e7e250367d215e67f609,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,D,4,True,라잉 레그 레이즈,0.9941267
+fitness_ef206f10d8fe406580a12fec,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,D,5,True,랫풀 다운,0.9998951
+fitness_ef89f890d623c73cd095df76,7,바벨 데드리프트,Z23,clip_e740a81edffa2815acf21587,D,7,True,바벨 데드리프트,0.9958411
+fitness_f0618c4e4910c6398cc13b98,6,로잉머신,Z89,clip_600f216c314caedb61334121,D,6,True,로잉머신,0.9990777
+fitness_f0bc33ebd36786fb7f09c1bf,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,D,3,True,딥스,0.99959975
+fitness_f0ca708fcd682b497ff5e380,10,바이시클 크런치,Z62,clip_90f35fab46a43b06703c71d6,C,10,True,바이시클 크런치,0.89821607
+fitness_f14f5a6673eb5d6dabdf825a,4,라잉 레그 레이즈,Z62,clip_8a22ddb400aed2107b2b8c06,E,4,True,라잉 레그 레이즈,0.8578764
+fitness_f153e70a436684887da87f4a,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,C,7,True,바벨 데드리프트,0.9698667
+fitness_f157e8d22bc58597bb9e3802,6,로잉머신,Z89,clip_d0e55cb869ede631d7703d0b,D,6,True,로잉머신,0.9997185
+fitness_f1a4512264aea9bcd403012f,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,D,7,True,바벨 데드리프트,0.9786365
+fitness_f1a80d0509a8dc53db3daec9,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,B,5,True,랫풀 다운,0.99987197
+fitness_f1c526a59b6466bfeb646b4a,5,랫풀 다운,Z89,clip_ac27e83c2ee1f6e8430686f8,A,5,True,랫풀 다운,0.99979717
+fitness_f1d11d71aa2799d28bf04b17,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,A,3,True,딥스,0.9997278
+fitness_f21027fdd4bc144e718c704f,8,바벨 런지,Z23,clip_13cdec7e2fb6f1cd801be43a,C,8,True,바벨 런지,0.99968994
+fitness_f242e946f40070f892b6d0b2,0,Y - Exercise,Z62,clip_6078868c0a32ee87d5992ae0,B,0,True,Y - Exercise,0.99438405
+fitness_f2777939c20366115033edc4,5,랫풀 다운,Z89,clip_d0fe53c32f87fb6094315e23,B,5,True,랫풀 다운,0.9996449
+fitness_f28e71f7ffe8db618a631d47,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,E,4,True,라잉 레그 레이즈,0.80163175
+fitness_f2addcbbf75ad76b7fab29b0,10,바이시클 크런치,Z62,clip_6537a6c5251ca799df8298b0,C,10,True,바이시클 크런치,0.99650794
+fitness_f2cb2f476419873462f3c254,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,B,7,True,바벨 데드리프트,0.99993825
+fitness_f3999ef6a25747b5d241dbf4,5,랫풀 다운,Z89,clip_348e5cc7482c3f36a6130f32,A,5,True,랫풀 다운,0.9972915
+fitness_f3a0a660d6fc3b63c2b58601,7,바벨 데드리프트,Z23,clip_d3b1a3509ad82cc13cf3e301,D,7,True,바벨 데드리프트,0.9947653
+fitness_f3a886c6476e8ae366d399c9,7,바벨 데드리프트,Z23,clip_bf836bc4be74b143debb9679,D,7,True,바벨 데드리프트,0.9992023
+fitness_f3ee46870a5b3da2dbd72220,4,라잉 레그 레이즈,Z62,clip_873fccd7f80b8b1dff1ec988,E,4,True,라잉 레그 레이즈,0.98155737
+fitness_f3ff60f6a3cec7e10b2e9a00,7,바벨 데드리프트,Z23,clip_232741a9a8eed0689bac58eb,A,7,True,바벨 데드리프트,0.9744666
+fitness_f40623d3cb0bb8f4334fb609,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,B,0,True,Y - Exercise,0.99962413
+fitness_f420b54d0d5d88bbf7ac91ca,3,딥스,Z89,clip_7ca7b191af92b3c2e62d1331,E,3,True,딥스,0.9947633
+fitness_f424fbf5ca357d7de36e047a,4,라잉 레그 레이즈,Z62,clip_f0425efcf82569132dc26005,A,4,True,라잉 레그 레이즈,0.8871788
+fitness_f434b8f192fc0aa3077f7024,4,라잉 레그 레이즈,Z62,clip_294d86d76b5935846e4f2b90,A,4,True,라잉 레그 레이즈,0.9710816
+fitness_f456aa519d84ca297cf3d0b4,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,D,11,True,케이블 크런치,0.9946215
+fitness_f46330859f0c279320809549,1,니푸쉬업,Z62,clip_29bbb0eb5106d9cd5668ac64,B,1,True,니푸쉬업,0.9994319
+fitness_f49cee87a7878d082ebea830,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,C,1,True,니푸쉬업,0.99774337
+fitness_f4af8b80493c95d3548e2465,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,B,1,True,니푸쉬업,0.99963903
+fitness_f4b9b68ef5da1d8a58bc38f5,3,딥스,Z89,clip_4bed30b8c389e83bac9c09dc,E,3,True,딥스,0.99976176
+fitness_f4de2db358e83133e8ca3cc3,5,랫풀 다운,Z89,clip_c0530a311aebad8bacf14007,B,5,True,랫풀 다운,0.99957234
+fitness_f4de9f4a1864542f2026e7ea,9,바벨 로우,Z23,clip_7d0f2d5f2337a9f0daa0bfb2,A,7,False,바벨 데드리프트,0.93806
+fitness_f51e6c133f4f7a974087bd5f,2,덤벨 벤트오버 로우,Z23,clip_5b1ff326dfd38b2478496cf3,B,2,True,덤벨 벤트오버 로우,0.99987733
+fitness_f55ad23315e34fa13e4c2525,7,바벨 데드리프트,Z23,clip_c888cda576897e6d2944d8cb,B,7,True,바벨 데드리프트,0.99525636
+fitness_f55bd9aef708b40b2d0e9273,6,로잉머신,Z89,clip_619c1503f966c2df851c4cb1,D,6,True,로잉머신,0.9998969
+fitness_f58aa2a8ba67d6f50d935114,5,랫풀 다운,Z89,clip_fad7061cef4527f9b86b8a51,A,5,True,랫풀 다운,0.99775547
+fitness_f5d46bfaaa0a34de7da91710,1,니푸쉬업,Z62,clip_66636fbbf5c7514260efca10,A,1,True,니푸쉬업,0.99999917
+fitness_f5ebd98b088f4ab072c394d6,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,E,3,True,딥스,0.99941313
+fitness_f5f32031d3e00213074994b5,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,A,0,True,Y - Exercise,0.81463414
+fitness_f62843d8080323648a5af9b0,7,바벨 데드리프트,Z23,clip_751d9c2955ef9db13cbf9763,B,7,True,바벨 데드리프트,0.9990495
+fitness_f642a1bd69838ae6e42c40ce,10,바이시클 크런치,Z62,clip_de40f822179ddb009dd9728e,E,10,True,바이시클 크런치,0.986108
+fitness_f65d9576604da26822663ba6,2,덤벨 벤트오버 로우,Z23,clip_5775b31956576c81304f0dac,A,2,True,덤벨 벤트오버 로우,0.7887761
+fitness_f67bc0963515a85feba43b25,2,덤벨 벤트오버 로우,Z23,clip_52d493013b8de867021eeddb,D,2,True,덤벨 벤트오버 로우,0.99823415
+fitness_f6817d7652b9e9341989b305,1,니푸쉬업,Z62,clip_b4e926f7e03e00941a92f863,D,1,True,니푸쉬업,0.9998324
+fitness_f6940eb8d54442bcfcb9d3d5,3,딥스,Z89,clip_9ecb0f3b8d5ffcb6e5843cac,B,3,True,딥스,0.9998461
+fitness_f6b68d24b74e357a6100defb,11,케이블 크런치,Z89,clip_76022a076966a130a2cb22e1,D,5,False,랫풀 다운,0.43233
+fitness_f6c2117e9c47422ee8134a64,3,딥스,Z89,clip_8449856ae1ea8eeac55f1d35,B,3,True,딥스,0.99975854
+fitness_f7540f5e30aa9b385a2105f6,6,로잉머신,Z89,clip_de1f129bf126662061a5c42d,E,6,True,로잉머신,0.9998939
+fitness_f75c3ca192f9f02e4c4a944a,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,A,0,True,Y - Exercise,0.74388677
+fitness_f787d264528e0638e37f7b50,8,바벨 런지,Z23,clip_21fa700ad136404900ea9e96,B,8,True,바벨 런지,0.9999927
+fitness_f7d2f91d591ac38ef70e64e1,0,Y - Exercise,Z62,clip_0a207dbdacbaf3b1d7414671,C,0,True,Y - Exercise,0.99972695
+fitness_f7d73dfdfc844cce4558cbc5,4,라잉 레그 레이즈,Z62,clip_69b123cf5ae84813ef5a8921,D,4,True,라잉 레그 레이즈,0.99457526
+fitness_f7e9b46b087cf3d06b719491,7,바벨 데드리프트,Z23,clip_4e2dadaeef40af7a58b63bcc,B,7,True,바벨 데드리프트,0.9985322
+fitness_f7fbab37abaa11b4ee47ed88,6,로잉머신,Z89,clip_331e7f19fa09691bf3fa3553,D,6,True,로잉머신,0.99237883
+fitness_f815741e112659cb498e8c7d,11,케이블 크런치,Z89,clip_f697cbbd3f695c54d7979c57,B,11,True,케이블 크런치,0.9970197
+fitness_f83b925fbea5ada28fb751b6,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,A,7,True,바벨 데드리프트,0.99299943
+fitness_f848f63eb943f7ed0b15849c,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,A,6,True,로잉머신,0.999892
+fitness_f88d7cba3c5578dad6564f4d,9,바벨 로우,Z23,clip_794731d524c333358c49a8f2,C,7,False,바벨 데드리프트,0.9996557
+fitness_f8acf5bcb136f52d6b0e7430,7,바벨 데드리프트,Z23,clip_f9201f820609de7bc3d11992,C,7,True,바벨 데드리프트,0.86161864
+fitness_f8b0ce200e079533f156e5ec,6,로잉머신,Z89,clip_147cb54367edc54e11823711,B,6,True,로잉머신,0.99955934
+fitness_f8d01a5597f71864e8c03137,6,로잉머신,Z89,clip_e714e4ec285858cbe9e0c91c,E,6,True,로잉머신,0.9999285
+fitness_f8e70a40e09932f54216e11b,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,E,2,True,덤벨 벤트오버 로우,0.97536576
+fitness_f8f3a87c61c8c2701563bdf7,6,로잉머신,Z89,clip_18b56f1d8eac1263f8966a3f,A,6,True,로잉머신,0.9998627
+fitness_f958ee38ba198697d8bcae85,0,Y - Exercise,Z62,clip_b9cc2ff13b438518336473a0,A,0,True,Y - Exercise,0.9962936
+fitness_f97147a3b73214e577a9d68d,1,니푸쉬업,Z62,clip_68bec6955ae8a78ae968079f,A,1,True,니푸쉬업,0.99999714
+fitness_f9e8801d0e055c352a7b42ba,2,덤벨 벤트오버 로우,Z23,clip_f0ae40da090eaa76052d31af,B,2,True,덤벨 벤트오버 로우,0.9996166
+fitness_fa2e9fca56a8900a4a477983,7,바벨 데드리프트,Z23,clip_10345a7fb168e16837e32d85,B,7,True,바벨 데드리프트,0.8048911
+fitness_fa44b665f2b5d336bf9e01ba,1,니푸쉬업,Z62,clip_75f47fce28ab0b66e004d34e,C,1,True,니푸쉬업,0.9995579
+fitness_fa5053ddca5d610cbbef17fc,6,로잉머신,Z89,clip_f4be26d8f6e4597712bcee02,E,6,True,로잉머신,0.9998938
+fitness_fa68f551b565614bd56c7a5d,11,케이블 크런치,Z89,clip_e8c8b401be682f38115b9a49,E,11,True,케이블 크런치,0.99662197
+fitness_fa84cc18a7041b20ae73feac,5,랫풀 다운,Z89,clip_83ab6d5b313b07a49c0ef399,A,5,True,랫풀 다운,0.99978286
+fitness_fa97b436b302b761d825c0d0,8,바벨 런지,Z23,clip_2baaacb511e5113e39045ba0,B,8,True,바벨 런지,0.9999958
+fitness_facc1b3ade1a17e7fadf8eb6,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,E,11,True,케이블 크런치,0.9978071
+fitness_fb566d81910b884cf78cfd16,3,딥스,Z89,clip_a9470d2bc6007d4ca998257f,D,3,True,딥스,0.99926716
+fitness_fba08c62f5e89a10f8ee16ec,8,바벨 런지,Z23,clip_cfc7ce9097a57fa331e717f5,D,8,True,바벨 런지,0.99998355
+fitness_fbcdb1b7659f0fd3820361e2,6,로잉머신,Z89,clip_ef35803c973a6b6b30923073,A,6,True,로잉머신,0.9995505
+fitness_fc64d53be68a153120ef923f,8,바벨 런지,Z23,clip_e2a665582b3eb4dfc71aaefa,C,8,True,바벨 런지,0.9997762
+fitness_fc885ec21f906b1a918998f0,2,덤벨 벤트오버 로우,Z23,clip_38423f50ca40c2f047ae4048,E,2,True,덤벨 벤트오버 로우,0.9776758
+fitness_fcb586831174a46db9e975b9,2,덤벨 벤트오버 로우,Z23,clip_3cbc29a68cea2fcdbbdd30a8,B,2,True,덤벨 벤트오버 로우,0.9993988
+fitness_fcc02038591b3cfbf4310bef,1,니푸쉬업,Z62,clip_a0b8b2bc611b7cb383f02604,C,1,True,니푸쉬업,0.99996805
+fitness_fd1fa56a0c3c68708a0b68b6,7,바벨 데드리프트,Z23,clip_189f2722e75501ae142d23ab,B,7,True,바벨 데드리프트,0.996865
+fitness_fd4059c44ab322992a9c6f1d,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,E,3,True,딥스,0.99996805
+fitness_fd7a2558558f8a7db668675a,7,바벨 데드리프트,Z23,clip_d9896bcb09de2a8d37a8220a,E,7,True,바벨 데드리프트,0.95574397
+fitness_fdd87d5da8d348e12a5085eb,0,Y - Exercise,Z62,clip_5934a486b2aab9fae2efbad3,C,0,True,Y - Exercise,0.9994696
+fitness_fe543eb69862cc9ae3f34e45,0,Y - Exercise,Z62,clip_94f0f03f54fb2f8254ac4bd7,E,0,True,Y - Exercise,0.99737513
+fitness_fe5fa672bfb52e0df68c2ed3,8,바벨 런지,Z23,clip_16d90f13038eb1fa429cdfac,D,8,True,바벨 런지,0.99995375
+fitness_fe7bd67539b744894bbbc446,4,라잉 레그 레이즈,Z62,clip_c35475714d1818b65db37638,A,4,True,라잉 레그 레이즈,0.62673324
+fitness_fe94724a2a5dff42082c32ab,2,덤벨 벤트오버 로우,Z23,clip_b3b4e91b6e0084688f3250fb,C,2,True,덤벨 벤트오버 로우,0.4174447
+fitness_ff94824442b6f92619ae1de3,3,딥스,Z89,clip_b136eec4bb43ba8f1c58e75d,C,3,True,딥스,0.999703
+fitness_ffacba1b2fc6d27f77f576fc,3,딥스,Z89,clip_faed9eac63589b51bf8d95ba,C,3,True,딥스,0.9994848
+fitness_ffc32eda3b5bd6ee7c9ad8a0,0,Y - Exercise,Z62,clip_3f9afa805d5e80cbcf922aa6,C,0,True,Y - Exercise,0.9991534
+fitness_fff63d3d18213f8fced84e9a,11,케이블 크런치,Z89,clip_5d8b7d1e5636778636847a31,A,11,True,케이블 크런치,0.9817187

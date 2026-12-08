@@ -1,0 +1,3 @@
+image_id,image_path,split,target_id,exercise,equipment,pose,person_id,source_subject_id,clip_id,state_code,camera,frame_no,width,height,file_size_bytes,x1,y1,x2,y2,pred
+fitness_7f54f377cc482944a6f151cf,images/train/fitness_7f54f377cc482944a6f151cf.jpg,train,7,바벨 데드리프트,바벨/덤벨,선 자세,Z18,Z18,clip_fd9d2dbaa8d945b5f27af3a8,291,E,23,384,216,31393,149.4551239013672,95.92449951171876,195.64697265625,178.6061248779297,9
+fitness_ede4b548b72488e86ab078c1,images/train/fitness_ede4b548b72488e86ab078c1.jpg,train,9,바벨 로우,바벨/덤벨,선 자세,Z18,Z18,clip_fe20524184459e36ee9bb608,245,B,31,384,216,37033,185.66671752929688,71.6430892944336,222.31741333007807,181.3081970214844,7
